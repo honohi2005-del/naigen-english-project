@@ -5349,6 +5349,41 @@
       "textSha256": "5abddc5f1420c1af5108a9d4172fe6dedd8b5a8c8549386df3298232f7a5a98a",
       "seconds": 7.16,
       "revision": "67e3dccdd9c9"
+    },
+    {
+      "id": 786,
+      "file": "q786.mp3",
+      "textSha256": "b4765634ad80b37c06a370029fbd55f6eb5fa040436bebf1a629fe64101fe7d3",
+      "seconds": 19.06,
+      "revision": "3ea6e23075ee"
+    },
+    {
+      "id": 787,
+      "file": "q787.mp3",
+      "textSha256": "547791f656c1ea1c53c6ea10056150cc8dd4ac0cf20108607e6c9e4747735050",
+      "seconds": 12.14,
+      "revision": "246e1dedcff1"
+    },
+    {
+      "id": 788,
+      "file": "q788.mp3",
+      "textSha256": "b3fa1dd2fc2b8b0f35572464f57f70485b7dc0dce052ff1eafe949efad7527f8",
+      "seconds": 28.08,
+      "revision": "4ffdea14fd00"
+    },
+    {
+      "id": 789,
+      "file": "q789.mp3",
+      "textSha256": "3f21294848c2052bdb8b0f63ac827ebc88e6645b018b7319a96ef68969e2c33c",
+      "seconds": 11.11,
+      "revision": "50533fdc5b04"
+    },
+    {
+      "id": 790,
+      "file": "q790.mp3",
+      "textSha256": "0293efd4defdaf41af2c768f137d5412c840d674ebc722c9ef091c55137de218",
+      "seconds": 15.52,
+      "revision": "cf9af64a41e5"
     }
   ]
 }
