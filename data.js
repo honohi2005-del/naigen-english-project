@@ -775,4 +775,9 @@ window.MAXIMS = [
   {"id":774,"audioId":795,"topic":"学びと思考","topicLabel":"学びと思考","ja":"歳を取ると、予測誤差の大きい対象が煩わしく感じるものだ。","en":"As we grow older, things that generate large prediction errors tend to feel bothersome."},
   {"id":775,"audioId":796,"topic":"行動と内省","topicLabel":"行動と内省","ja":"よほど深刻な状況にならないかぎり、人間は自分自身についてのネガティブな情報に反応しないし、それが行動の変化を促すことはない。","en":"Unless a situation becomes extremely serious, people do not respond to negative information about themselves, nor does it prompt them to change their behavior."},
   {"id":776,"audioId":797,"topic":"意味と思索","topicLabel":"意味と思索","ja":"道でバイクにはねられてコンクリートに頭をぶつけて私が谷川俊太郎のようにハートフルな詩人の感性の持ち主に生まれ変わったとして、それで救われるのは結局のところ私一人の魂だけだ。","en":"Even if I were hit by a motorcycle on the street, struck my head on the concrete, and were reborn with the warm-hearted sensibility of a poet like Shuntaro Tanikawa, in the end, the only soul that would be saved would be my own."},
+  {"id":777,"audioId":798,"topic":"行動と内省","topicLabel":"行動と内省","ja":"人は易きほうへと流れる。","en":"People tend to take the easier path."},
+  {"id":778,"audioId":799,"topic":"社会と人との関係","topicLabel":"社会と人との関係","ja":"目の前にいる相手をどうにかしてやろうと思うから力みが生まれる。","en":"Tension arises when I try to do something about the person right in front of me."},
+  {"id":779,"audioId":800,"topic":"表現と学習","topicLabel":"表現と学習","ja":"舞台に上がったら、まず、会場を左から右にさっと見渡そう。","en":"When I step onto the stage, I should first sweep my gaze quickly across the room from left to right."},
+  {"id":780,"audioId":801,"topic":"学びと思考","topicLabel":"学びと思考","ja":"思いつきでやって失敗して反省する、というのが私のお決まりの成長パターンだ。だから、私は運のいい人間なんだと思う。","en":"My usual pattern of growth is to act on an idea, fail, and reflect. That is why I think I am lucky."},
+  {"id":781,"audioId":802,"topic":"意味と思索","topicLabel":"意味と思索","ja":"「今の気持ち」の内容自体を深刻に受け止める必要はない。","en":"I do not need to take the content of my present feelings too seriously."},
 ];
