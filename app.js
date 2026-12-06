@@ -16,7 +16,7 @@
     practiceScreen: $('practice-screen'), libraryScreen: $('library-screen'), practiceScreenTab: $('practice-screen-tab'), libraryScreenTab: $('library-screen-tab'), libraryCount: $('library-count'), libraryResultCount: $('library-result-count'), librarySearch: $('library-search'), libraryList: $('library-list'), libraryEmpty: $('library-empty'),
     total: $('total-count'), tabs: [...document.querySelectorAll('.mode-tab')], randomPicker: $('random-picker'), randomPlay: $('random-play'), orderedPlay: $('ordered-play'), numberedPlay: [...document.querySelectorAll('[data-start-number]')], picker: $('topic-picker'), topic: $('topic-select'), topicPlay: $('topic-play'), topicCount: $('topic-count'),
     topicSpeechButtons: $('topic-speech-buttons'), topicSpeechCard: $('topic-speech-card'), topicSpeechTitle: $('topic-speech-title'), topicSpeechText: $('topic-speech-text'), topicSpeechIndex: $('topic-speech-index'), topicSpeechWordCount: $('topic-speech-word-count'), topicSpeechGenerate: $('topic-speech-generate'), topicSpeechPlay: $('topic-speech-play'), topicSpeechStatus: $('topic-speech-status'),
-    modeLabel: $('mode-label'), number: $('item-number'), topicLabel: $('item-topic'), source: $('source-page'), en: $('english-quote'), enJa: $('english-japanese'), speak: $('speak-button'), pause: $('pause-button'), modelSpeed: $('model-speed'), repeatTwice: $('repeat-twice'), modelLoop: $('model-loop-button'), speechStatus: $('speech-status'), previous: $('previous-button'), previousTen: $('previous-ten-button'), previousFifty: $('previous-fifty-button'), next: $('next-button'), orderedNext: $('ordered-next-button'), nextTen: $('next-ten-button'), nextFifty: $('next-fifty-button'),
+    modeLabel: $('mode-label'), number: $('item-number'), topicLabel: $('item-topic'), source: $('source-page'), en: $('english-quote'), enJa: $('english-japanese'), speak: $('speak-button'), pause: $('pause-button'), modelSpeed: $('model-speed'), repeatTwice: $('repeat-twice'), repeatThree: $('repeat-three-button'), modelLoop: $('model-loop-button'), speechStatus: $('speech-status'), previous: $('previous-button'), previousTen: $('previous-ten-button'), previousFifty: $('previous-fifty-button'), next: $('next-button'), orderedNext: $('ordered-next-button'), nextTen: $('next-ten-button'), nextFifty: $('next-fifty-button'),
     series: $('series-bar'), seriesStatus: $('series-status'), stop: $('series-stop'), record: $('record-button'), recordStatus: $('record-status'), recordList: $('record-list'), recordAll: $('record-play-all'), recordTrio: $('record-model-trio'), recordClear: $('record-delete-all'), recordCount: $('record-count'), install: $('install-button')
   };
   let mode = 'random', current = null, series = null, seriesTimer = null, quoteAudio = null, quotePlaybackActive = false, speechVersion = 0, recorder = null, recordingParts = [], recordStream = null, allRecords = [], playbackQueue = [], playbackAudio = null, recordPlaybackRun = null, trioPlayback = null, recordObjectUrls = [], installPrompt = null, recordingStarting = false, recordSavePending = false, recordDeletionPending = false;
@@ -190,12 +190,13 @@
   }
   function updateSeriesStatus() {
     if (!series) return;
-    const repeatLabel = series.repeatCount === 2 ? '（各格言を2回）' : '';
+    const repeatLabel = series.repeatCount > 1 ? `（各格言を${series.repeatCount}回）` : '';
+    const readPosition = series.repeatCount > 1 ? ` · ${series.currentReadCount}/${series.repeatCount}回目` : '';
     const position = `${series.pos} / ${series.queue.length}`;
     const label = { random: 'ランダム', ordered: '順番', numbered: '番号順', topic: 'トピック' }[series.type] || '連続';
     ui.seriesStatus.textContent = series.type === 'model'
-      ? `モデル音声を連続再生中${repeatLabel} · ${position}`
-      : `${label}連続再生${repeatLabel} · ${position}`;
+      ? `モデル音声を連続再生中${repeatLabel} · ${position}${readPosition}`
+      : `${label}連続再生${repeatLabel} · ${position}${readPosition}`;
   }
   function rememberRandom(item) {
     if (!item) return;
@@ -384,9 +385,9 @@
     audio.play().catch(fail);
   }
   function chooseRandom(list = items) { if (!list.length) return null; return list[Math.floor(Math.random() * list.length)]; }
-  function startSeries(type, list) {
+  function startSeries(type, list, repeatCountOverride = null) {
     if (!list.length) { ui.speechStatus.textContent = 'このモードに再生できる一文がありません。'; return; }
-    const repeatCount = ui.repeatTwice.checked ? 2 : 1;
+    const repeatCount = repeatCountOverride ?? (ui.repeatTwice.checked ? 2 : 1);
     if (type === 'model') {
       const pool = [...new Map(list.map(item => [item.id, item])).values()];
       if (pool.length < 2) { ui.speechStatus.textContent = '別の一文がないため、連続再生できません。'; return; }
@@ -866,6 +867,7 @@
   ui.topicSpeechPlay.addEventListener('click', playTopicSpeech);
   ui.topicPlay.addEventListener('click', () => startSeries('topic', topicItems()));
   ui.modelLoop.addEventListener('click', () => { if (current) startSeries('model', mode === 'topic' ? topicItems() : items); });
+  ui.repeatThree.addEventListener('click', () => startSeries('ordered', sourceOrderedItems, 3));
   try { ui.repeatTwice.checked = localStorage.getItem('naigen-repeat-maxims-twice') === 'true'; }
   catch { /* Repeat mode can still be selected for this session. */ }
   ui.repeatTwice.addEventListener('change', () => {
@@ -921,7 +923,7 @@
   ui.recordClear.addEventListener('click', deleteAllRecords);
   window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); installPrompt = event; ui.install.hidden = false; });
   ui.install.addEventListener('click', async () => { if (!installPrompt) return; installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; ui.install.hidden = true; });
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=100').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=101').catch(() => {});
 
   ui.total.textContent = `${items.length}件`;
   renderLibrary();
