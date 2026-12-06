@@ -167,17 +167,17 @@
   function topicItems() { return items.filter(item => item.topic === ui.topic.value); }
   function updatePreviousButton() {
     const historyMatchesCurrent = randomHistory[randomHistoryPos]?.id === current?.id;
-    ui.previous.disabled = series?.type === 'model' || series?.type === 'ordered' || series?.type === 'numbered' || series?.type === 'topic'
+    ui.previous.disabled = series?.type === 'model' || series?.type === 'shuffled' || series?.type === 'ordered' || series?.type === 'numbered' || series?.type === 'topic'
       ? series.pos <= 1
       : !historyMatchesCurrent || randomHistoryPos <= 0;
   }
   function updateOrderedNextButton() {
-    if (series?.type === 'numbered') { ui.orderedNext.disabled = series.pos >= series.queue.length; return; }
+    if (series?.type === 'numbered' || series?.type === 'shuffled') { ui.orderedNext.disabled = series.pos >= series.queue.length; return; }
     const index = sourceOrderedItems.findIndex(item => item.id === current?.id);
     ui.orderedNext.disabled = index < 0 || index >= sourceOrderedItems.length - 1;
   }
   function stepNavigation() {
-    const inSeriesQueue = series?.type === 'ordered' || series?.type === 'numbered';
+    const inSeriesQueue = series?.type === 'shuffled' || series?.type === 'ordered' || series?.type === 'numbered';
     const queue = inSeriesQueue ? series.queue : sourceOrderedItems;
     return { queue, index: queue.findIndex(item => item.id === current?.id), inSeriesQueue };
   }
@@ -193,7 +193,7 @@
     const repeatLabel = series.repeatCount > 1 ? `（各格言を${series.repeatCount}回）` : '';
     const readPosition = series.repeatCount > 1 ? ` · ${series.currentReadCount}/${series.repeatCount}回目` : '';
     const position = `${series.pos} / ${series.queue.length}`;
-    const label = { random: 'ランダム', ordered: '順番', numbered: '番号順', topic: 'トピック' }[series.type] || '連続';
+    const label = { random: 'ランダム', shuffled: 'ランダム', ordered: '順番', numbered: '番号順', topic: 'トピック' }[series.type] || '連続';
     ui.seriesStatus.textContent = series.type === 'model'
       ? `モデル音声を連続再生中${repeatLabel} · ${position}${readPosition}`
       : `${label}連続再生${repeatLabel} · ${position}${readPosition}`;
@@ -400,7 +400,8 @@
       return;
     }
     stopSeries();
-    series = { type, queue: type === 'random' ? shuffledAfter(list, current?.id) : [...list], pos: 0, repeatCount, currentItemId: null, currentReadCount: 0 };
+    const queue = type === 'random' ? shuffledAfter(list, current?.id) : type === 'shuffled' ? shuffled(list) : [...list];
+    series = { type, queue, pos: 0, repeatCount, currentItemId: null, currentReadCount: 0 };
     ui.series.hidden = false;
     advanceSeries();
   }
@@ -428,7 +429,13 @@
       if (series.pos >= series.queue.length) {
         if (series.type === 'random') { series.queue = shuffledAfter(items, current?.id); series.pos = 0; }
         else if (series.type === 'model') { series.queue = shuffledAfter(series.pool, current?.id); series.pos = 0; }
-        else { stopSeries(); ui.orderedNext.disabled = true; ui.speechStatus.textContent = '最後の格言まで再生しました。'; return; }
+        else {
+          const completedType = series.type;
+          stopSeries();
+          if (completedType === 'shuffled') ui.speechStatus.textContent = '全格言のランダム再生が終わりました。';
+          else { ui.orderedNext.disabled = true; ui.speechStatus.textContent = '最後の格言まで再生しました。'; }
+          return;
+        }
       }
       current = series.queue[series.pos++];
       if (series.type === 'random') rememberRandom(current);
@@ -456,7 +463,7 @@
   }
   function randomOne() { stopSeries(); const next = chooseRandom(mode === 'topic' ? topicItems() : items); if (next) { rememberRandom(current); rememberRandom(next); renderItem(next); } }
   function nextInSourceOrder() {
-    if (series?.type === 'ordered' || series?.type === 'numbered') { advanceSeries(true); return; }
+    if (series?.type === 'shuffled' || series?.type === 'ordered' || series?.type === 'numbered') { advanceSeries(true); return; }
     const index = sourceOrderedItems.findIndex(item => item.id === current?.id);
     const next = sourceOrderedItems[index + 1];
     if (!next) return;
@@ -492,7 +499,7 @@
   }
   function previousRandom() {
     if (recordPlaybackRun || trioPlayback) stopSeries();
-    if (series?.type === 'model' || series?.type === 'ordered' || series?.type === 'numbered' || series?.type === 'topic') {
+    if (series?.type === 'model' || series?.type === 'shuffled' || series?.type === 'ordered' || series?.type === 'numbered' || series?.type === 'topic') {
       if (series.pos <= 1) return;
       const activeSeries = series;
       window.clearTimeout(seriesTimer);
@@ -867,7 +874,7 @@
   ui.topicSpeechPlay.addEventListener('click', playTopicSpeech);
   ui.topicPlay.addEventListener('click', () => startSeries('topic', topicItems()));
   ui.modelLoop.addEventListener('click', () => { if (current) startSeries('model', mode === 'topic' ? topicItems() : items); });
-  ui.repeatThree.addEventListener('click', () => startSeries('ordered', sourceOrderedItems, 3));
+  ui.repeatThree.addEventListener('click', () => startSeries('shuffled', sourceOrderedItems, 3));
   try { ui.repeatTwice.checked = localStorage.getItem('naigen-repeat-maxims-twice') === 'true'; }
   catch { /* Repeat mode can still be selected for this session. */ }
   ui.repeatTwice.addEventListener('change', () => {
