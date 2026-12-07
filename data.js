@@ -781,4 +781,5 @@ window.MAXIMS = [
   {"id":780,"audioId":801,"topic":"学びと思考","topicLabel":"学びと思考","ja":"思いつきでやって失敗して反省する、というのが私のお決まりの成長パターンだ。だから、私は運のいい人間なんだと思う。","en":"My usual pattern of growth is to act on an idea, fail, and reflect. That is why I think I am lucky."},
   {"id":781,"audioId":802,"topic":"意味と思索","topicLabel":"意味と思索","ja":"「今の気持ち」の内容自体を深刻に受け止める必要はない。","en":"I do not need to take the content of my present feelings too seriously."},
   {"id":782,"audioId":803,"topic":"行動と内省","topicLabel":"行動と内省","ja":"できれば「どんぶり勘定」で暮らしたい。","en":"If possible, I would like to live without keeping a strict account of my spending."},
+  {"id":783,"audioId":804,"topic":"意味と思索","topicLabel":"意味と思索","ja":"吟味するに値するは、時の試練を経た言葉のみ。","en":"The only words worth examining are those that have stood the test of time."},
 ];
