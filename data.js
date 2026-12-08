@@ -783,4 +783,5 @@ window.MAXIMS = [
   {"id":782,"audioId":803,"topic":"行動と内省","topicLabel":"行動と内省","ja":"できれば「どんぶり勘定」で暮らしたい。","en":"If possible, I would like to live without keeping a strict account of my spending."},
   {"id":783,"audioId":804,"topic":"意味と思索","topicLabel":"意味と思索","ja":"吟味するに値するは、時の試練を経た言葉のみ。","en":"The only words worth examining are those that have stood the test of time."},
   {"id":784,"audioId":805,"topic":"社会と人との関係","topicLabel":"社会と人との関係","ja":"このまま行くと、人間がボタン一つ押しさえすれば、ほぼすべての物事が「適切」に自動処理される世界になるのではないか。","en":"Are we heading toward a world where almost everything is automatically handled “appropriately” at the press of a single button?"},
+  {"id":785,"audioId":806,"topic":"学びと思考","topicLabel":"学びと思考","ja":"完全な習得とは、その対象なり行為なりに飽き切って、もはや何も感じなくなる、ということだ。","en":"Complete mastery means becoming so thoroughly bored with a subject or activity that you no longer feel anything about it."},
 ];
