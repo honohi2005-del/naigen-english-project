@@ -782,4 +782,5 @@ window.MAXIMS = [
   {"id":781,"audioId":802,"topic":"意味と思索","topicLabel":"意味と思索","ja":"「今の気持ち」の内容自体を深刻に受け止める必要はない。","en":"I do not need to take the content of my present feelings too seriously."},
   {"id":782,"audioId":803,"topic":"行動と内省","topicLabel":"行動と内省","ja":"できれば「どんぶり勘定」で暮らしたい。","en":"If possible, I would like to live without keeping a strict account of my spending."},
   {"id":783,"audioId":804,"topic":"意味と思索","topicLabel":"意味と思索","ja":"吟味するに値するは、時の試練を経た言葉のみ。","en":"The only words worth examining are those that have stood the test of time."},
+  {"id":784,"audioId":805,"topic":"社会と人との関係","topicLabel":"社会と人との関係","ja":"このまま行くと、人間がボタン一つ押しさえすれば、ほぼすべての物事が「適切」に自動処理される世界になるのではないか。","en":"Are we heading toward a world where almost everything is automatically handled “appropriately” at the press of a single button?"},
 ];
