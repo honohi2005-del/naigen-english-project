@@ -789,5 +789,7 @@ window.MAXIMS = [
   {"id":788,"audioId":809,"topic":"学びと思考","topicLabel":"学びと思考","ja":"人に何かを習うとき、教える側の教える相手（この場合、教わる側）の成長の度合に対する期待に応えなければならないという教わる側の信念は、負の強化（こんな習い事、やめてしまおうかな）につながる恐れがある。","en":"When learning from someone, a learner may believe they must meet the teacher’s expectations for how much they should improve. This belief may lead to negative reinforcement: “Maybe I should just quit these lessons.”"},
   {"id":789,"audioId":810,"topic":"行動と内省","topicLabel":"行動と内省","ja":"脳が疲弊する状況をとにかく回避せよ。","en":"Above all, avoid situations that leave your brain exhausted."},
   {"id":790,"audioId":811,"topic":"発音と身体","topicLabel":"発音と身体","ja":"発音とは腔内におけるダンスだ。","en":"Pronunciation is a dance inside the mouth."},
-  {"id":791,"audioId":812,"topic":"学びと思考","topicLabel":"学びと思考","ja":"さっきまで意識に浮かんでいなかったアイディアが、今ふと浮かぶのは何故か。現在のドーパミン濃度とどの程度関係があるか？","en":"Why does an idea that was not in my awareness a moment ago suddenly come to mind now? To what extent is this related to my current dopamine level?"}
+  {"id":791,"audioId":812,"topic":"学びと思考","topicLabel":"学びと思考","ja":"さっきまで意識に浮かんでいなかったアイディアが、今ふと浮かぶのは何故か。現在のドーパミン濃度とどの程度関係があるか？","en":"Why does an idea that was not in my awareness a moment ago suddenly come to mind now? To what extent is this related to my current dopamine level?"},
+  {"id":792,"audioId":813,"topic":"表現と学習","topicLabel":"表現と学習","ja":"落語もまた、合気道で言われるところの「気の流れ」の表現形式の一つである。","en":"Rakugo is also one way of expressing what aikido calls the “flow of ki.”"},
+  {"id":793,"audioId":814,"topic":"意味と思索","topicLabel":"意味と思索","ja":"見た瞬間に分かった気になってしまうのが嫌なら、はじめから見なければいいというだけの話だ。","en":"If you dislike feeling as though you understand something the moment you see it, you can simply choose not to look at it in the first place."}
 ];
