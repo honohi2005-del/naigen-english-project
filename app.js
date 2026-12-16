@@ -22,7 +22,7 @@
   let mode = 'random', current = null, series = null, seriesTimer = null, quoteAudio = null, quotePlaybackActive = false, speechVersion = 0, recorder = null, recordingParts = [], recordStream = null, allRecords = [], playbackQueue = [], playbackAudio = null, recordPlaybackRun = null, trioPlayback = null, recordObjectUrls = [], installPrompt = null, recordingStarting = false, recordSavePending = false, recordDeletionPending = false;
   let randomHistory = [], randomHistoryPos = -1;
   let topicSpeechActive = false, topicSpeechVersion = 0, topicSpeechAudio = null, topicSpeechManifestPromise = null;
-  let topicSpeechBatchActive = false, topicSpeechBatchVersion = 0, topicSpeechBatchAudio = null, topicSpeechBatchResolve = null;
+  let topicSpeechBatchActive = false, topicSpeechBatchVersion = 0, topicSpeechBatchAudio = null, topicSpeechAssetsById = new Map();
   const topicSpeechSlugs = { '意味と思索': 'meaning', '学びと思考': 'learning', '行動と内省': 'action', '発音と身体': 'voice', '表現と学習': 'expression', '社会と人との関係': 'society' };
   const playbackRates = [0.5, 0.75, 1, 1.25, 1.5, 2];
   let modelPlaybackRate = 1;
@@ -333,16 +333,16 @@
     const wasActive = topicSpeechBatchActive;
     topicSpeechBatchVersion++;
     topicSpeechBatchActive = false;
-    const cancel = topicSpeechBatchResolve;
-    topicSpeechBatchResolve = null;
-    if (cancel) cancel();
-    else if (topicSpeechBatchAudio) {
-      topicSpeechBatchAudio.onended = null;
-      topicSpeechBatchAudio.onerror = null;
-      topicSpeechBatchAudio.onplaying = null;
-      topicSpeechBatchAudio.pause();
-      topicSpeechBatchAudio.currentTime = 0;
+    if (topicSpeechBatchAudio) {
+      const audio = topicSpeechBatchAudio;
       topicSpeechBatchAudio = null;
+      audio.onended = null;
+      audio.onerror = null;
+      audio.onplaying = null;
+      audio.pause();
+      try { audio.currentTime = 0; } catch { /* The media may not be ready yet. */ }
+      audio.removeAttribute('src');
+      audio.load();
     }
     ui.topicSpeechBatchPlay.textContent = '全テーマをランダムに3回ずつ再生';
     if (message && wasActive) ui.topicSpeechBatchStatus.textContent = message;
@@ -351,6 +351,10 @@
     if (!topicSpeechManifestPromise) {
       topicSpeechManifestPromise = fetch('./audio/topic-speeches/manifest.json', { cache: 'no-cache' })
         .then(response => { if (!response.ok) throw new Error(`音声一覧 HTTP ${response.status}`); return response.json(); })
+        .then(manifest => {
+          topicSpeechAssetsById = new Map((manifest.assets || []).map(asset => [asset.id, asset]));
+          return manifest;
+        })
         .catch(error => { topicSpeechManifestPromise = null; throw error; });
     }
     return topicSpeechManifestPromise;
@@ -445,72 +449,81 @@
       console.error('Topic speech audio playback failed:', error.message);
     }
   }
-  async function playTopicSpeechBatch() {
+  function playTopicSpeechBatch() {
     if (topicSpeechBatchActive) { stopTopicSpeechBatch('一括再生を停止しました。'); return; }
     stopSeries();
+    stopTopicSpeech();
     const version = ++topicSpeechBatchVersion;
     topicSpeechBatchActive = true;
     ui.topicSpeechBatchPlay.textContent = '一括再生を停止';
-    ui.topicSpeechBatchStatus.textContent = '音声一覧を読み込んでいます…';
-    try {
-      const manifest = await loadTopicSpeechManifest();
-      if (version !== topicSpeechBatchVersion) return;
-      const assetsById = new Map((manifest.assets || []).map(asset => [asset.id, asset]));
-      const speeches = [];
-      Object.entries(topicSpeechSets).forEach(([topic, library]) => {
-        const slug = topicSpeechSlugs[topic];
-        library.forEach((text, index) => {
-          const id = `${slug}-${String(index + 1).padStart(2, '0')}`;
-          const asset = assetsById.get(id);
-          if (!asset) throw new Error(`音声ファイルが見つかりません: ${id}`);
-          speeches.push({ topic, index, asset });
-        });
-      });
-      if (speeches.length !== 180) throw new Error(`英文数が180件ではありません: ${speeches.length}`);
-      const queue = shuffled(speeches).flatMap(speech => [0, 1, 2].map(repetition => ({ speech, repetition })));
-      for (let index = 0; index < queue.length; index++) {
-        if (version !== topicSpeechBatchVersion || !topicSpeechBatchActive) return;
-        const { speech, repetition } = queue[index];
-        ui.topicSpeechBatchStatus.textContent = `${index + 1}/540 · ${speech.topic} ${speech.index + 1}/30（${repetition + 1}/3回目）`;
-        const played = await new Promise((resolve, reject) => {
-          const audio = new Audio(`./audio/topic-speeches/${encodeURIComponent(speech.asset.file)}?v=${speech.asset.revision}`);
-          topicSpeechBatchAudio = audio;
-          let settled = false;
-          const finish = (result, error = null) => {
-            if (settled) return;
-            settled = true;
-            audio.onended = null;
-            audio.onerror = null;
-            audio.onplaying = null;
-            if (topicSpeechBatchAudio === audio) topicSpeechBatchAudio = null;
-            topicSpeechBatchResolve = null;
-            if (error) reject(error); else resolve(result);
-          };
-          topicSpeechBatchResolve = () => {
-            audio.pause();
-            audio.currentTime = 0;
-            finish(false);
-          };
-          audio.onerror = () => finish(false, new Error(`音声を読み込めません: ${speech.asset.file}`));
-          audio.onended = () => finish(true);
-          audio.play().catch(error => finish(false, error));
-        });
-        if (version !== topicSpeechBatchVersion || !topicSpeechBatchActive) return;
-        if (!played) throw new Error('音声を再生できませんでした。');
-      }
+    const speeches = [];
+    Object.entries(topicSpeechSets).forEach(([topic, library]) => {
+      const slug = topicSpeechSlugs[topic];
+      if (!slug) return;
+      library.forEach((text, index) => speeches.push({ topic, index, slug }));
+    });
+    if (speeches.length !== 180) {
       topicSpeechBatchActive = false;
-      topicSpeechBatchAudio = null;
-      topicSpeechBatchPlay.textContent = '全テーマをランダムに3回ずつ再生';
-      ui.topicSpeechBatchStatus.textContent = '全180英文を各3回再生しました（合計540回）。';
-    } catch (error) {
-      if (version !== topicSpeechBatchVersion) return;
-      topicSpeechBatchActive = false;
-      topicSpeechBatchAudio = null;
-      topicSpeechBatchResolve = null;
       ui.topicSpeechBatchPlay.textContent = '全テーマをランダムに3回ずつ再生';
-      ui.topicSpeechBatchStatus.textContent = '一括再生を続けられませんでした。音声一覧と通信状況を確認してください。';
-      console.error('Topic speech batch playback failed:', error.message);
+      ui.topicSpeechBatchStatus.textContent = `一括再生を開始できません（英文数: ${speeches.length}件）。`;
+      return;
     }
+    const queue = shuffled(speeches).flatMap(speech => [0, 1, 2].map(repetition => ({ speech, repetition })));
+    const audio = new Audio();
+    topicSpeechBatchAudio = audio;
+    let currentFile = '';
+    let currentIndex = 0;
+    const isCurrent = () => version === topicSpeechBatchVersion && topicSpeechBatchActive && topicSpeechBatchAudio === audio;
+    const releaseAudio = () => {
+      audio.onended = null;
+      audio.onerror = null;
+      audio.onplaying = null;
+      if (topicSpeechBatchAudio === audio) topicSpeechBatchAudio = null;
+      audio.pause();
+      try { audio.currentTime = 0; } catch { /* The media may not be ready yet. */ }
+      audio.removeAttribute('src');
+      audio.load();
+    };
+    const finish = () => {
+      if (!isCurrent()) return;
+      topicSpeechBatchActive = false;
+      releaseAudio();
+      ui.topicSpeechBatchPlay.textContent = '全テーマをランダムに3回ずつ再生';
+      ui.topicSpeechBatchStatus.textContent = '全180英文を各3回再生しました（合計540回）。';
+    };
+    const fail = error => {
+      if (!isCurrent()) return;
+      const reason = error?.name || error?.message || '再生エラー';
+      topicSpeechBatchActive = false;
+      releaseAudio();
+      ui.topicSpeechBatchPlay.textContent = '全テーマをランダムに3回ずつ再生';
+      ui.topicSpeechBatchStatus.textContent = `一括再生を停止しました（${currentFile}・${reason}）。ボタンを押して再試行してください。`;
+      console.error('Topic speech batch playback failed:', { file: currentFile, error });
+    };
+    const playItem = index => {
+      if (!isCurrent()) return;
+      if (index >= queue.length) { finish(); return; }
+      currentIndex = index;
+      const { speech, repetition } = queue[index];
+      const id = `${speech.slug}-${String(speech.index + 1).padStart(2, '0')}`;
+      const asset = topicSpeechAssetsById.get(id);
+      currentFile = asset?.file || `${id}.mp3`;
+      ui.topicSpeechBatchStatus.textContent = `${index + 1}/540 · ${speech.topic} ${speech.index + 1}/30（${repetition + 1}/3回目）`;
+      const revision = asset?.revision ? `?v=${encodeURIComponent(asset.revision)}` : '';
+      audio.src = `./audio/topic-speeches/${encodeURIComponent(currentFile)}${revision}`;
+      try {
+        const playback = audio.play();
+        if (playback && typeof playback.catch === 'function') playback.catch(fail);
+      } catch (error) {
+        fail(error);
+      }
+    };
+    audio.onended = () => { if (isCurrent()) playItem(currentIndex + 1); };
+    audio.onerror = () => {
+      const code = audio.error?.code;
+      fail(new Error(code ? `MediaError ${code}` : '音声ファイルを読み込めません'));
+    };
+    playItem(0);
   }
   function stopSpeech() {
     speechVersion++;
@@ -1111,7 +1124,8 @@
   ui.recordClear.addEventListener('click', deleteAllRecords);
   window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); installPrompt = event; ui.install.hidden = false; });
   ui.install.addEventListener('click', async () => { if (!installPrompt) return; installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; ui.install.hidden = true; });
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=102').catch(() => {});
+  loadTopicSpeechManifest().catch(error => console.warn('Topic speech manifest prefetch failed:', error.message));
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=103').catch(() => {});
 
   ui.total.textContent = `${items.length}件`;
   renderLibrary();

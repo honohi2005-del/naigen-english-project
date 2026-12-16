@@ -1,6 +1,6 @@
-const CACHE = 'naigen-en-project-v179';
+const CACHE = 'naigen-en-project-v180';
 const CACHE_PREFIX = 'naigen-en-project-';
-const CORE = ['./?v=150', './index.html?v=150', './styles.css?v=26', './app.js?v=93', './data.js?v=137', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './audio/manifest.json?v=176', './audio/topic-speeches/manifest.json'];
+const CORE = ['./?v=150', './index.html?v=150', './styles.css?v=26', './app.js?v=94', './data.js?v=137', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './audio/manifest.json?v=176', './audio/topic-speeches/manifest.json'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await cache.addAll(CORE);
