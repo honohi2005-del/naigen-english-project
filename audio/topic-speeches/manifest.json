@@ -2,817 +2,1627 @@
   "model": "gemini-3.8-flash-tts",
   "voice": "Algieba",
   "style": "Calm, clear, unhurried General American English with a naturally low male speaking voice.",
-  "generatedAt": "2026-11-25T00:51:11.058Z",
+  "generatedAt": "2026-12-16T21:15:10.234Z",
   "assets": [
     {
       "id": "meaning-01",
       "topic": "意味と思索",
       "file": "meaning-01.mp3",
-      "textSha256": "acc3f9bd3caf301bcb88a576fa037c65f4a14e804989cdf87f041b62ee5e086a",
-      "wordCount": 68,
-      "seconds": 34.4,
-      "revision": "0307746e140e"
+      "textSha256": "1e2dfc992512df4ba36abbda6fc0f7ff65a9cb9e1cbe66e1d64925469d1355d6",
+      "wordCount": 66,
+      "seconds": 32.83,
+      "revision": "85cf4ca74539"
     },
     {
       "id": "meaning-02",
       "topic": "意味と思索",
       "file": "meaning-02.mp3",
-      "textSha256": "022fed23a7f3367ce47361489a4c546a08f78918cdfdd716a64a2447a430fe25",
-      "wordCount": 67,
-      "seconds": 34.08,
-      "revision": "c6c67fed5904"
+      "textSha256": "5637c261dde4126503efe86205bcd87c0567f6dda7a185aca2e3f239b1da74dd",
+      "wordCount": 66,
+      "seconds": 31.69,
+      "revision": "84f5ae724681"
     },
     {
       "id": "meaning-03",
       "topic": "意味と思索",
       "file": "meaning-03.mp3",
-      "textSha256": "27d4f3ed67884a728920b03e53e90e60720f35b51109f1579b4aaff26eb72cf6",
-      "wordCount": 65,
-      "seconds": 36.16,
-      "revision": "b21d814fd751"
+      "textSha256": "4f987735e2b1227cdb35986b3c98369cb83b3cade900cedf161be7097fba96b1",
+      "wordCount": 63,
+      "seconds": 30.64,
+      "revision": "b87ebafcb7b8"
     },
     {
       "id": "meaning-04",
       "topic": "意味と思索",
       "file": "meaning-04.mp3",
-      "textSha256": "31ca09d4872257e88f8d06bda793ac34c4002c34584f47bfc5ac1319cd08c762",
-      "wordCount": 61,
-      "seconds": 27.08,
-      "revision": "c8cdd8176945"
+      "textSha256": "eed9fcc6efb26d3e808a88d1a8966514b26f8cb5651bb19bb803faf0d18c4aff",
+      "wordCount": 60,
+      "seconds": 26.73,
+      "revision": "0e7c73f0c31b"
     },
     {
       "id": "meaning-05",
       "topic": "意味と思索",
       "file": "meaning-05.mp3",
-      "textSha256": "ea39551311813c3254ea2d5c127a46b81b2b029ab29f27736109fa39e3280e8a",
-      "wordCount": 69,
-      "seconds": 32.64,
-      "revision": "f103caba6917"
+      "textSha256": "7ea5e58ee0ae2f25e6dc77b48d87a1cedeacad1809c083f764976003ae87e17a",
+      "wordCount": 66,
+      "seconds": 30.89,
+      "revision": "f0899d16a07c"
     },
     {
       "id": "meaning-06",
       "topic": "意味と思索",
       "file": "meaning-06.mp3",
-      "textSha256": "62a256253f9a18633ac301b86508e80101d11ac0e00634b44f048e94e50679a9",
-      "wordCount": 68,
-      "seconds": 32.84,
-      "revision": "8b8f4b62024f"
+      "textSha256": "2863bdb039e0a1907788e10a7236a365113e89205577362dc2f8612016ca1066",
+      "wordCount": 67,
+      "seconds": 34.88,
+      "revision": "784a1321fa7e"
     },
     {
       "id": "meaning-07",
       "topic": "意味と思索",
       "file": "meaning-07.mp3",
-      "textSha256": "a4174a4c901537338ea5dea423b0a4cf1cb226704d7efefb5ee780dbaf24dbf6",
+      "textSha256": "258912a35dd600a55e5fe4c6711108fab835e9f7e56a37c910fa2ac66872d408",
       "wordCount": 68,
-      "seconds": 35.28,
-      "revision": "012dd7963cb5"
+      "seconds": 34.19,
+      "revision": "f95493ac6d21"
     },
     {
       "id": "meaning-08",
       "topic": "意味と思索",
       "file": "meaning-08.mp3",
-      "textSha256": "53835ca2f45c9a05bd3c091fe05a283b9261841b2b15e759dc3b197167d60f83",
-      "wordCount": 69,
-      "seconds": 32.68,
-      "revision": "5611ac0de05a"
+      "textSha256": "53959fed344c6939c8cee02084a2174a507adda0fc8ff948dbe90bfc6dc0e8f4",
+      "wordCount": 66,
+      "seconds": 33.98,
+      "revision": "998510098130"
     },
     {
       "id": "meaning-09",
       "topic": "意味と思索",
       "file": "meaning-09.mp3",
-      "textSha256": "7a3eab01d310a72a6e090cf8a61f3a853b9319f29036a6b33221d0c371869067",
-      "wordCount": 68,
-      "seconds": 32.92,
-      "revision": "49b8f4aed6b1"
+      "textSha256": "544f7fd5758ef1b7ba8fffcbd9b630e129572fb72be9de441142cd0e2f47f00a",
+      "wordCount": 67,
+      "seconds": 31.31,
+      "revision": "de94547fc98d"
     },
     {
       "id": "meaning-10",
       "topic": "意味と思索",
       "file": "meaning-10.mp3",
-      "textSha256": "2d7d45e0106dae415cb55b206537fef8e4feb134d06f4bd3a80617a4eaa6d686",
+      "textSha256": "ace4150fdb4c9636bf9e40c2dd4f97c8b98c479c648375baa9def4b6877e7071",
       "wordCount": 60,
-      "seconds": 25.72,
-      "revision": "fd307ba32b97"
+      "seconds": 23.79,
+      "revision": "1f85acf1f7d4"
     },
     {
       "id": "meaning-11",
       "topic": "意味と思索",
       "file": "meaning-11.mp3",
-      "textSha256": "d8cdf30fac7701f3eeb9c7e5233024c037153bd3cf19a1eff5bcc619f9b63075",
-      "wordCount": 68,
-      "seconds": 30.64,
-      "revision": "f97c27abbd48"
+      "textSha256": "607e8347954b1186e442e70759d9a98964972ad63fafe0fa3065e2423d90f3b9",
+      "wordCount": 64,
+      "seconds": 30.21,
+      "revision": "bc130ac0d0a0"
     },
     {
       "id": "meaning-12",
       "topic": "意味と思索",
       "file": "meaning-12.mp3",
-      "textSha256": "778bec846b78ef125f118205c27fb27f71346d967305ca6ea30e75e593812348",
-      "wordCount": 67,
-      "seconds": 32.32,
-      "revision": "511bd2778bd7"
+      "textSha256": "6fbc44bad6332ba06b0431b8ee10336ce65dc565f190e1b455571f975038564c",
+      "wordCount": 65,
+      "seconds": 31.48,
+      "revision": "50de4233bada"
     },
     {
       "id": "meaning-13",
       "topic": "意味と思索",
       "file": "meaning-13.mp3",
-      "textSha256": "49b30dfa06b520fc550cb5ad3807bdad4a29099f1c66ef6a0da67d4bd2ac31fe",
+      "textSha256": "b7a5519cea16f9665df009d21ba84c5f51efd3587477edb31087fb20cd67a745",
       "wordCount": 67,
-      "seconds": 29.88,
-      "revision": "8f33a26555de"
+      "seconds": 31.74,
+      "revision": "ba3a449f5c03"
     },
     {
       "id": "meaning-14",
       "topic": "意味と思索",
       "file": "meaning-14.mp3",
-      "textSha256": "e078aa3bed1f4e1b2dbe77bb2fe33d21da5ae9058066cdad432897c67398f20b",
-      "wordCount": 61,
-      "seconds": 29.08,
-      "revision": "5eb4c7c681b8"
+      "textSha256": "6b7f087e5cefc12090faca3f8af6bd116f2c2cfa4b2577f6d8c1908d3e422307",
+      "wordCount": 60,
+      "seconds": 26.95,
+      "revision": "a91c7ef37540"
     },
     {
       "id": "meaning-15",
       "topic": "意味と思索",
       "file": "meaning-15.mp3",
-      "textSha256": "01cb95ba263f1574c328ec525f21863a9f79b03d25eb0b3f446b26f141aa92cc",
+      "textSha256": "828dfcf987425914cda6d31ecb3809e9d33c761313c9ad43a1c1824306d2051d",
       "wordCount": 60,
-      "seconds": 27.4,
-      "revision": "d794e69a23c1"
+      "seconds": 25.08,
+      "revision": "0f86bafb410a"
+    },
+    {
+      "id": "meaning-16",
+      "topic": "意味と思索",
+      "file": "meaning-16.mp3",
+      "textSha256": "d9dafc268182911a5162d48dec2b4e5cc53453a84464c45703364aa451ce0f57",
+      "wordCount": 69,
+      "seconds": 35.18,
+      "revision": "0329dc07caf0"
+    },
+    {
+      "id": "meaning-17",
+      "topic": "意味と思索",
+      "file": "meaning-17.mp3",
+      "textSha256": "3fc5d008f0c162ca890996d3356c0ce9fa60619d5b3cfbfd51962877f20d88a5",
+      "wordCount": 68,
+      "seconds": 31.35,
+      "revision": "cb08779a5ea3"
+    },
+    {
+      "id": "meaning-18",
+      "topic": "意味と思索",
+      "file": "meaning-18.mp3",
+      "textSha256": "abd75a09b0f1e0e6a6a75a6ca4a9f1853cb6bed0dcdd69ae6e15f9f45f41baec",
+      "wordCount": 69,
+      "seconds": 30.53,
+      "revision": "092d194f9dc4"
+    },
+    {
+      "id": "meaning-19",
+      "topic": "意味と思索",
+      "file": "meaning-19.mp3",
+      "textSha256": "c94a0842f4fecc75c520e175c1fdf201daac3be21a1c2756de10ec7c93184d7e",
+      "wordCount": 67,
+      "seconds": 30.89,
+      "revision": "31c773449bcc"
+    },
+    {
+      "id": "meaning-20",
+      "topic": "意味と思索",
+      "file": "meaning-20.mp3",
+      "textSha256": "47fed4b05c9deef9d8ded713e54243b789a4e3bde8bed7d5f86b3c992008cb0d",
+      "wordCount": 69,
+      "seconds": 29.35,
+      "revision": "b9884a5e889a"
+    },
+    {
+      "id": "meaning-21",
+      "topic": "意味と思索",
+      "file": "meaning-21.mp3",
+      "textSha256": "605561da770877dd526a2abfa7f4c20e256b2f5ff03c4e3412c0bd31560c53c7",
+      "wordCount": 66,
+      "seconds": 29.07,
+      "revision": "9d720194622f"
+    },
+    {
+      "id": "meaning-22",
+      "topic": "意味と思索",
+      "file": "meaning-22.mp3",
+      "textSha256": "d2a36d89ea64cc9baedd6407b43959586da0edd5b9738d8a28c9921b7723f62e",
+      "wordCount": 70,
+      "seconds": 30.53,
+      "revision": "a2a1ade83f27"
+    },
+    {
+      "id": "meaning-23",
+      "topic": "意味と思索",
+      "file": "meaning-23.mp3",
+      "textSha256": "967db211011ee85187240c07e7955f65183d0a7033ca9947002e83f55fd9b291",
+      "wordCount": 70,
+      "seconds": 31.44,
+      "revision": "48f24955c31c"
+    },
+    {
+      "id": "meaning-24",
+      "topic": "意味と思索",
+      "file": "meaning-24.mp3",
+      "textSha256": "9dc606c2f668f2c4eeed0ecb5933e77c7042e4728a05fce695b7bea4aacfcc25",
+      "wordCount": 63,
+      "seconds": 29.48,
+      "revision": "10b5a64a9714"
+    },
+    {
+      "id": "meaning-25",
+      "topic": "意味と思索",
+      "file": "meaning-25.mp3",
+      "textSha256": "5ea280ae58c455e167042d5ad1538e23a9b80b150bbdc26909d5cc8ec1b6d672",
+      "wordCount": 65,
+      "seconds": 29.57,
+      "revision": "559015b3fd7b"
+    },
+    {
+      "id": "meaning-26",
+      "topic": "意味と思索",
+      "file": "meaning-26.mp3",
+      "textSha256": "e58b25dc4f1faf01ada559109eefea5730f46bd8104360f652396024332b1c97",
+      "wordCount": 68,
+      "seconds": 30.59,
+      "revision": "c3f3827de5e3"
+    },
+    {
+      "id": "meaning-27",
+      "topic": "意味と思索",
+      "file": "meaning-27.mp3",
+      "textSha256": "b69f12cebfa0c9af6ece2924e094c93bb06c098acbac82cf29e2563b43534e0e",
+      "wordCount": 68,
+      "seconds": 32.58,
+      "revision": "aca0574e95fa"
+    },
+    {
+      "id": "meaning-28",
+      "topic": "意味と思索",
+      "file": "meaning-28.mp3",
+      "textSha256": "f9fe7c97a9a1928891e6f3ec2e8bc4d3cd3a654d4511ac344467dd0600e2ead1",
+      "wordCount": 67,
+      "seconds": 29.67,
+      "revision": "d05020269e92"
+    },
+    {
+      "id": "meaning-29",
+      "topic": "意味と思索",
+      "file": "meaning-29.mp3",
+      "textSha256": "eda1456e1496d59ef753a401ce54cb84051be4ac5b59245005db88f7d256a326",
+      "wordCount": 65,
+      "seconds": 29.97,
+      "revision": "f490255c043c"
+    },
+    {
+      "id": "meaning-30",
+      "topic": "意味と思索",
+      "file": "meaning-30.mp3",
+      "textSha256": "291e3a02741f807eff17b2cc0dc88d6d944aa722c788cf2c63b54d6ed35c8040",
+      "wordCount": 67,
+      "seconds": 32.96,
+      "revision": "b6c470bb28fc"
     },
     {
       "id": "learning-01",
       "topic": "学びと思考",
       "file": "learning-01.mp3",
-      "textSha256": "0289ef598064fb972b576fc642457b02d024829cbdae64c688e6a0a60475636f",
+      "textSha256": "13a9fdb5c44cfde0375f52757991ab9a8fc0714c9aa93c1cf39b71fa69fa947c",
       "wordCount": 64,
-      "seconds": 33.72,
-      "revision": "76f80030e45a"
+      "seconds": 31.03,
+      "revision": "9575c57369e1"
     },
     {
       "id": "learning-02",
       "topic": "学びと思考",
       "file": "learning-02.mp3",
-      "textSha256": "686d116e2e0293f16b2ee253a73050c4b8f4830c3761af9e828f2741fc0e8fc4",
+      "textSha256": "b600902a7235bc2417f7bf37743366c0ea71ea08c71831cab9331e689be710df",
       "wordCount": 63,
-      "seconds": 32.6,
-      "revision": "e7942b2d8e66"
+      "seconds": 33.29,
+      "revision": "cb04aeaead3f"
     },
     {
       "id": "learning-03",
       "topic": "学びと思考",
       "file": "learning-03.mp3",
-      "textSha256": "afd42ea08b599fba41a65b8fa4fa65b5e9e856082d47e3637e0b50d14f82d7f6",
+      "textSha256": "812b15cb2e04448493dd7833f16f87820c93656ee49e6ea76995963412fc1c3e",
       "wordCount": 60,
-      "seconds": 26.04,
-      "revision": "2fee793caa8c"
+      "seconds": 24.64,
+      "revision": "5f81768e1970"
     },
     {
       "id": "learning-04",
       "topic": "学びと思考",
       "file": "learning-04.mp3",
-      "textSha256": "25880020781ce27fea345c32d0f60c0e36c1293be84f4845dbab19aaf0a3ed50",
-      "wordCount": 69,
-      "seconds": 29.6,
-      "revision": "bfbf3a0d4522"
+      "textSha256": "b05ad419cec15168525c4a8f01bf9c3807c21872b2028bbc94e8ece5c7e0ca84",
+      "wordCount": 68,
+      "seconds": 29.37,
+      "revision": "6b292bf0761e"
     },
     {
       "id": "learning-05",
       "topic": "学びと思考",
       "file": "learning-05.mp3",
-      "textSha256": "626d46e64095cee8de5f1406915ef209729ad38b56d9a92c3397c8613feeff1a",
+      "textSha256": "8408ee39892e81f76fa35c7612d1f8bd51b6fa236fdd70172ca1099407afd9aa",
       "wordCount": 67,
-      "seconds": 31.72,
-      "revision": "4d5e9ed39b12"
+      "seconds": 30.48,
+      "revision": "22f7909b5bf0"
     },
     {
       "id": "learning-06",
       "topic": "学びと思考",
       "file": "learning-06.mp3",
-      "textSha256": "4d84fe8b43fe7e7cf511cba0b3e477f4f68154328bac776667060dc7b10d9c2f",
-      "wordCount": 65,
-      "seconds": 31.6,
-      "revision": "c3dea1566182"
+      "textSha256": "6f0e492978df9daf77cd55c57575ad80a74a037043b6b02e15ae377c82bf0b27",
+      "wordCount": 63,
+      "seconds": 33.68,
+      "revision": "ce7926abbaba"
     },
     {
       "id": "learning-07",
       "topic": "学びと思考",
       "file": "learning-07.mp3",
-      "textSha256": "95b75b7ec6e67672bbdcd337574aa0b9e8dc22bdea156aa69bc255511977ce39",
-      "wordCount": 67,
-      "seconds": 33.56,
-      "revision": "4843e8804b35"
+      "textSha256": "04f0240e299255930afc503216510392db227008535938a7a3a35f1fb379078c",
+      "wordCount": 68,
+      "seconds": 34.21,
+      "revision": "ae0832aa36df"
     },
     {
       "id": "learning-08",
       "topic": "学びと思考",
       "file": "learning-08.mp3",
-      "textSha256": "ee6c05c0518039366bcb121215da23a6fd87ac95095e38a08c9bd7576c1c5d30",
-      "wordCount": 64,
-      "seconds": 32.08,
-      "revision": "9bfa75af0b24"
+      "textSha256": "9dff3e52ca58c74da53601f1dd158b7f73f85974b881893e68e93868bd076fd2",
+      "wordCount": 62,
+      "seconds": 32.17,
+      "revision": "c81f75efed2c"
     },
     {
       "id": "learning-09",
       "topic": "学びと思考",
       "file": "learning-09.mp3",
-      "textSha256": "4ecf2c2709a6a77671492e1505c0cd561bf38e084959da9af84a4f278fe1e80f",
-      "wordCount": 69,
-      "seconds": 33,
-      "revision": "5243ed6371ae"
+      "textSha256": "8384adcffbd4574227ab0867e4a06fd6de8ce203060a1ebc5abb58ea8caf1e55",
+      "wordCount": 68,
+      "seconds": 34.7,
+      "revision": "793c9fdbb0a6"
     },
     {
       "id": "learning-10",
       "topic": "学びと思考",
       "file": "learning-10.mp3",
-      "textSha256": "ffc788ed21235a84fb7cb9576f72216f2625e980da4e6e3006f8dd6fd08cef9f",
-      "wordCount": 65,
-      "seconds": 32.4,
-      "revision": "0e30b8374d78"
+      "textSha256": "37f99a84832b35fbe628a970dd0c0d4595d10d509526b0e0261e758d8ecf81b8",
+      "wordCount": 63,
+      "seconds": 30.04,
+      "revision": "3735a6b6bdd4"
     },
     {
       "id": "learning-11",
       "topic": "学びと思考",
       "file": "learning-11.mp3",
-      "textSha256": "a85aa4ca44cd292c44c543301f3eb43afcd910ea0e961f944fb7a2c7929433a5",
-      "wordCount": 68,
-      "seconds": 32.52,
-      "revision": "282c87b1bfd1"
+      "textSha256": "6136484fd1593cba5a8d3aecd76d4a51726d0e55352b553da0e7801fd74658a9",
+      "wordCount": 67,
+      "seconds": 33.41,
+      "revision": "3bcf07546b4e"
     },
     {
       "id": "learning-12",
       "topic": "学びと思考",
       "file": "learning-12.mp3",
-      "textSha256": "5ebb59f46aac604680f6f44e038a3ac8a69f51069c63352d191ce728682d2f84",
+      "textSha256": "c44bd2733b501e085f185dd3406d184072481be0d9464a947dcef656a59cb2d0",
       "wordCount": 60,
-      "seconds": 29.16,
-      "revision": "6f087a85a346"
+      "seconds": 28.13,
+      "revision": "d11b151eed5b"
     },
     {
       "id": "learning-13",
       "topic": "学びと思考",
       "file": "learning-13.mp3",
-      "textSha256": "678a0f66b4dbe634ad540538850b6bc0a5d8c478ecd8722cf06ffc576d1546e2",
-      "wordCount": 68,
-      "seconds": 35.6,
-      "revision": "9799f8d45681"
+      "textSha256": "310aebc0f63e88750931c58e62e85d22b80f737ed664aefc5bab3fce122c394c",
+      "wordCount": 65,
+      "seconds": 31.81,
+      "revision": "25c52f509fb6"
     },
     {
       "id": "learning-14",
       "topic": "学びと思考",
       "file": "learning-14.mp3",
-      "textSha256": "ba3328858bde27ecba9b0f2b725fc108a89651b64bf5dd92bd27db671bf2a399",
-      "wordCount": 69,
-      "seconds": 31.44,
-      "revision": "8b02b7a593a5"
+      "textSha256": "ac4b0997d793bb06bdbb994b127eae970fe8451a9717d64afd01711cd348446e",
+      "wordCount": 67,
+      "seconds": 30.44,
+      "revision": "30906e49200a"
     },
     {
       "id": "learning-15",
       "topic": "学びと思考",
       "file": "learning-15.mp3",
-      "textSha256": "172c41019dd4a9d1103d6f5c0a63e48a8a701a3912287e2ebbea19217e9baba3",
+      "textSha256": "4295d64de830522211518a3234b64ff480e93dc2a3aee821b1a991d313e857a8",
+      "wordCount": 62,
+      "seconds": 30.7,
+      "revision": "46df6663ed37"
+    },
+    {
+      "id": "learning-16",
+      "topic": "学びと思考",
+      "file": "learning-16.mp3",
+      "textSha256": "d1aab5cf46803952e47ce94804cf05be46f4feb6ab4b1fd42e154764c0047bbf",
+      "wordCount": 69,
+      "seconds": 31.07,
+      "revision": "d916fd2c4e97"
+    },
+    {
+      "id": "learning-17",
+      "topic": "学びと思考",
+      "file": "learning-17.mp3",
+      "textSha256": "359792345a69d855f282d50eac4f2c7b346bb762c01f92cd3ca25f276d7c4cac",
+      "wordCount": 67,
+      "seconds": 27.06,
+      "revision": "66fc35b4f76e"
+    },
+    {
+      "id": "learning-18",
+      "topic": "学びと思考",
+      "file": "learning-18.mp3",
+      "textSha256": "3d566fe5e0c7a34654befc44de62a75d3448576f222c9450203f2a96bc8c5b74",
+      "wordCount": 68,
+      "seconds": 30.24,
+      "revision": "8efb4ce0eb0f"
+    },
+    {
+      "id": "learning-19",
+      "topic": "学びと思考",
+      "file": "learning-19.mp3",
+      "textSha256": "ab7c59911038b233b9e0468735ce86cd8fe805498c6e9c3183e41b0140aa26fe",
+      "wordCount": 66,
+      "seconds": 29.24,
+      "revision": "879f42a947c0"
+    },
+    {
+      "id": "learning-20",
+      "topic": "学びと思考",
+      "file": "learning-20.mp3",
+      "textSha256": "a82b46dd699f9c59be3dab5213a7c269052d02a1db0741463bf4145e2348f3c7",
+      "wordCount": 63,
+      "seconds": 26.95,
+      "revision": "ff469c8a52a2"
+    },
+    {
+      "id": "learning-21",
+      "topic": "学びと思考",
+      "file": "learning-21.mp3",
+      "textSha256": "ccd446ab9d10bee6fb7514a978a9cd7fdee77a213b8f7b6fcf65c14f8f927562",
+      "wordCount": 67,
+      "seconds": 32.72,
+      "revision": "d7882aa2153d"
+    },
+    {
+      "id": "learning-22",
+      "topic": "学びと思考",
+      "file": "learning-22.mp3",
+      "textSha256": "f0952514e0b5cd31030e9057d2810a265a4e06f011ee133ace9606d069005d92",
       "wordCount": 64,
-      "seconds": 28.36,
-      "revision": "7fb20d891966"
+      "seconds": 30.89,
+      "revision": "429509b106ab"
+    },
+    {
+      "id": "learning-23",
+      "topic": "学びと思考",
+      "file": "learning-23.mp3",
+      "textSha256": "508df1bc38a9e369bdafce73181514a183f9aed7854aa6026e612fe2f2a33d53",
+      "wordCount": 67,
+      "seconds": 29.43,
+      "revision": "b233f59d99c6"
+    },
+    {
+      "id": "learning-24",
+      "topic": "学びと思考",
+      "file": "learning-24.mp3",
+      "textSha256": "7cda7b19162ef7b56c114c2ab81fe62ed28d10dc4957f879f55d5e38e48d5ee9",
+      "wordCount": 65,
+      "seconds": 27.89,
+      "revision": "f41b6ad29bfd"
+    },
+    {
+      "id": "learning-25",
+      "topic": "学びと思考",
+      "file": "learning-25.mp3",
+      "textSha256": "9518abdc46e56314a2ca5a1179e28b6f32903d6151e60f2a0fb4fa45864a019e",
+      "wordCount": 65,
+      "seconds": 30.29,
+      "revision": "45109d6864d8"
+    },
+    {
+      "id": "learning-26",
+      "topic": "学びと思考",
+      "file": "learning-26.mp3",
+      "textSha256": "909ca9bad7330ef68b0e2b7ca51f694fb5fa62f1e95b23ce2b1a49ff8a3371df",
+      "wordCount": 65,
+      "seconds": 29.02,
+      "revision": "763d4a445950"
+    },
+    {
+      "id": "learning-27",
+      "topic": "学びと思考",
+      "file": "learning-27.mp3",
+      "textSha256": "cfbba2380b9b58662270d0ac9c9da4d934a9f7e8bef5e760f25021b665d2bc75",
+      "wordCount": 70,
+      "seconds": 29.47,
+      "revision": "502222f4e915"
+    },
+    {
+      "id": "learning-28",
+      "topic": "学びと思考",
+      "file": "learning-28.mp3",
+      "textSha256": "53521fdc58473163d358654fcfb28bccf24899736a732635816ec0244550dd72",
+      "wordCount": 64,
+      "seconds": 27.59,
+      "revision": "8d8faa3ea9e7"
+    },
+    {
+      "id": "learning-29",
+      "topic": "学びと思考",
+      "file": "learning-29.mp3",
+      "textSha256": "326e5199346c89c765c4ad1ab3a320bc531a3dae03348dc42b987fb2d54b15b3",
+      "wordCount": 62,
+      "seconds": 26.54,
+      "revision": "171433cfd73a"
+    },
+    {
+      "id": "learning-30",
+      "topic": "学びと思考",
+      "file": "learning-30.mp3",
+      "textSha256": "287003bd272dab3ed6ea60cbe6be392d5d936ccf9608afc566422f833c855a3f",
+      "wordCount": 64,
+      "seconds": 29.01,
+      "revision": "e922f58da674"
     },
     {
       "id": "action-01",
       "topic": "行動と内省",
       "file": "action-01.mp3",
-      "textSha256": "36bdeb677629108057e1361660c8dad012fe068c3f0d59856cb2527816942e60",
-      "wordCount": 61,
-      "seconds": 30.2,
-      "revision": "a4b9f9ae7a8e"
+      "textSha256": "512880018e80938baaca485e73b2163f4521a7951543b79b42a45d8052e3de5a",
+      "wordCount": 60,
+      "seconds": 26.34,
+      "revision": "68735704cd6c"
     },
     {
       "id": "action-02",
       "topic": "行動と内省",
       "file": "action-02.mp3",
-      "textSha256": "46df4b62a772b3d9567ab0d32f4e17f34a9638dac6c65ba2e2e0e97f0ec25f6c",
-      "wordCount": 68,
-      "seconds": 32.08,
-      "revision": "fd6d48744993"
+      "textSha256": "7cc2ef10b84c419e86a813419cd9d221ee6389f3e80e4c4f4c8b647f082e4057",
+      "wordCount": 65,
+      "seconds": 29.64,
+      "revision": "63b0b275b96d"
     },
     {
       "id": "action-03",
       "topic": "行動と内省",
       "file": "action-03.mp3",
-      "textSha256": "81576238e1dafc13f197bf176d3fdbd06df3f6d05c1b821951a4c151a35f234e",
+      "textSha256": "f624ee5c801c7a553addbf44d6d39f48e609b3c4214f0a2baeb31b390eba2622",
       "wordCount": 67,
-      "seconds": 34.36,
-      "revision": "7563a3d15b51"
+      "seconds": 30.79,
+      "revision": "d5eea4e6895c"
     },
     {
       "id": "action-04",
       "topic": "行動と内省",
       "file": "action-04.mp3",
-      "textSha256": "77a28ee9adc8809e7726cbb99ef76ee6f8661b5595b9b32fc36c4e504b6182d8",
+      "textSha256": "b54136fc99fd1c13f1cb1891cf02d1baa2afd4811e8b28ae1fa568753772e562",
       "wordCount": 60,
-      "seconds": 26,
-      "revision": "3dc78dd84b68"
+      "seconds": 28.29,
+      "revision": "b275efa98931"
     },
     {
       "id": "action-05",
       "topic": "行動と内省",
       "file": "action-05.mp3",
-      "textSha256": "d9ddbc94bdb772910fb9890e0bbf721ee53669a7e9ea0d12581896fa8d838763",
+      "textSha256": "248e6bf6cb4d05906ed787ec8e6f9bdd7d9ca38856ed9c102fae7472181f55ed",
       "wordCount": 69,
-      "seconds": 34.96,
-      "revision": "bc7c92840d58"
+      "seconds": 32.41,
+      "revision": "8d62149c2164"
     },
     {
       "id": "action-06",
       "topic": "行動と内省",
       "file": "action-06.mp3",
-      "textSha256": "8d38e34f2a49f2d5b0d12d9cac959bf0858d3e46d03152f9588ba2ae5df166df",
-      "wordCount": 67,
-      "seconds": 31.84,
-      "revision": "7b1aa5edcd9b"
+      "textSha256": "380952c0a271e32065f5f782c72872e0bea03a292f2e76c8ea72766acd20effd",
+      "wordCount": 66,
+      "seconds": 36.23,
+      "revision": "a95eb796466b"
     },
     {
       "id": "action-07",
       "topic": "行動と内省",
       "file": "action-07.mp3",
-      "textSha256": "4e034ee7299e003c56afcbf4b9a38e403867768cc900ac504d87e76953f09b38",
+      "textSha256": "ddadff5b8796107f62973a609881084100771affbc23301375d7186d8fdb31c8",
       "wordCount": 60,
-      "seconds": 29.44,
-      "revision": "380113ff1cf0"
+      "seconds": 27.93,
+      "revision": "00d1983f414a"
     },
     {
       "id": "action-08",
       "topic": "行動と内省",
       "file": "action-08.mp3",
-      "textSha256": "50b9de4ec44d54efe63a6ce86b30f01f891a1e5a7d7e0af9e80947c17f7d8cd1",
+      "textSha256": "0d638ad01fb5f65780ade5deb87c358dd6616aecc9f6ebee4a7fb539a508a034",
       "wordCount": 60,
-      "seconds": 25.32,
-      "revision": "5e8115e33fe6"
+      "seconds": 26.75,
+      "revision": "2ce27b1e2e01"
     },
     {
       "id": "action-09",
       "topic": "行動と内省",
       "file": "action-09.mp3",
-      "textSha256": "ff2024a7f72160a879ec6e5f44b64dbd54d639df79e3681fac3a36d5777b3a0a",
-      "wordCount": 68,
-      "seconds": 36.4,
-      "revision": "b09bf01d8310"
+      "textSha256": "80e81108659699e7b97e9fcee5f0e3bcd80980a9d369d151878870346693b4c4",
+      "wordCount": 66,
+      "seconds": 33.82,
+      "revision": "39cca416b654"
     },
     {
       "id": "action-10",
       "topic": "行動と内省",
       "file": "action-10.mp3",
-      "textSha256": "8c3eb349f3faf74fb4dfae39a0bbbf5ba5ee61bf9c5251e31ee826320e3ea3fe",
-      "wordCount": 69,
-      "seconds": 33.76,
-      "revision": "6583a479c630"
+      "textSha256": "883c692e4f2bbcf7b69dd4dacab39b3350a87bbaf46d340bed6ba2ae3fc2c59e",
+      "wordCount": 70,
+      "seconds": 33.1,
+      "revision": "09b03c5e03b6"
     },
     {
       "id": "action-11",
       "topic": "行動と内省",
       "file": "action-11.mp3",
-      "textSha256": "3250bb9c866e42ffe2f0b1c739609cfeccd733540a353431676fe52c9351da42",
-      "wordCount": 62,
-      "seconds": 28.08,
-      "revision": "c102547ba57b"
+      "textSha256": "eb65eb5a627563800ab9cd44f1c86b023cf767596e1316e02c2988d875f8a25d",
+      "wordCount": 60,
+      "seconds": 28.65,
+      "revision": "c1020633b3ad"
     },
     {
       "id": "action-12",
       "topic": "行動と内省",
       "file": "action-12.mp3",
-      "textSha256": "c144df665c3003fd996c5401990e7c5ad792c74ea31bee2b2547d326dd4c337a",
-      "wordCount": 65,
-      "seconds": 31.36,
-      "revision": "82aee30d636b"
+      "textSha256": "8e55261cb6e095c5b943b21c3d59400d50c66c1d5a12a309e6ca725d4c7ff73e",
+      "wordCount": 64,
+      "seconds": 30.54,
+      "revision": "f15d7518c58c"
     },
     {
       "id": "action-13",
       "topic": "行動と内省",
       "file": "action-13.mp3",
-      "textSha256": "39edb91f9444d5a0163912588b0c724a327850494136594b9308801cfd31fb38",
-      "wordCount": 68,
-      "seconds": 29.68,
-      "revision": "d34b0f85c746"
+      "textSha256": "53a046e1ab17234c4726b4d171a6e45ca087b125a81bc8743f36881adceadd93",
+      "wordCount": 67,
+      "seconds": 29.25,
+      "revision": "a32726d32fd3"
     },
     {
       "id": "action-14",
       "topic": "行動と内省",
       "file": "action-14.mp3",
-      "textSha256": "445f15697c911fe75fc66ecd0196dca699e06c21e83ca47989f8ecd5cc880e6c",
-      "wordCount": 65,
-      "seconds": 33.08,
-      "revision": "85ed146353ec"
+      "textSha256": "33ef96aafd4981fe306423650391d4aa7db4f3a18726da8691f98f24fffb2f7d",
+      "wordCount": 64,
+      "seconds": 31.76,
+      "revision": "48500bfc305d"
     },
     {
       "id": "action-15",
       "topic": "行動と内省",
       "file": "action-15.mp3",
-      "textSha256": "6374be66702ca329c7ac4086c92a6b2f1c59ce54f53492fcf8f5a946f67fdc3f",
+      "textSha256": "7fc6b2fd4d423084b54bdfdd64ba9381f461954e665067ea6301c1f85db57e46",
+      "wordCount": 65,
+      "seconds": 30.49,
+      "revision": "5b0dc6dec128"
+    },
+    {
+      "id": "action-16",
+      "topic": "行動と内省",
+      "file": "action-16.mp3",
+      "textSha256": "11df15e90c9737ea5348dced192f61bc0e95c03adf0f64d377d26ac2a2e10eaa",
+      "wordCount": 66,
+      "seconds": 29.12,
+      "revision": "da0139f6558d"
+    },
+    {
+      "id": "action-17",
+      "topic": "行動と内省",
+      "file": "action-17.mp3",
+      "textSha256": "49d246b6a97f075b8f93856cf4fbdb985c744c20e705913e0478919433bc94a8",
+      "wordCount": 68,
+      "seconds": 31.87,
+      "revision": "b1783d9823e2"
+    },
+    {
+      "id": "action-18",
+      "topic": "行動と内省",
+      "file": "action-18.mp3",
+      "textSha256": "984506489f766ec94a0cf56494e1a5b922f56a4135d353866cd7d7eff15e98a9",
+      "wordCount": 66,
+      "seconds": 30.86,
+      "revision": "cb84b0897457"
+    },
+    {
+      "id": "action-19",
+      "topic": "行動と内省",
+      "file": "action-19.mp3",
+      "textSha256": "caf1be0c4cd84ab9747b10f8be1bb5fd34dc21bf5580e2d92d6ea4d15dcebcb0",
+      "wordCount": 69,
+      "seconds": 31.93,
+      "revision": "b80661db81e3"
+    },
+    {
+      "id": "action-20",
+      "topic": "行動と内省",
+      "file": "action-20.mp3",
+      "textSha256": "7ce79c8b2dd94d6e980b5815797d3c52179c95a2d813eedcdbb97d2e44f7dfc4",
       "wordCount": 67,
-      "seconds": 32.6,
-      "revision": "e16f2bf190ac"
+      "seconds": 30.59,
+      "revision": "c7fa717cf802"
+    },
+    {
+      "id": "action-21",
+      "topic": "行動と内省",
+      "file": "action-21.mp3",
+      "textSha256": "b4a5224bed32af6131ed19a0460c1ad3c164f9c056174912bddf024da469107c",
+      "wordCount": 63,
+      "seconds": 30.73,
+      "revision": "72eb08ff2601"
+    },
+    {
+      "id": "action-22",
+      "topic": "行動と内省",
+      "file": "action-22.mp3",
+      "textSha256": "04bfb4a2e37b483c1f318df45671fc21ae489b68e866e4129e0aa5833fb79c2e",
+      "wordCount": 62,
+      "seconds": 28.04,
+      "revision": "d9bc8b6f2dff"
+    },
+    {
+      "id": "action-23",
+      "topic": "行動と内省",
+      "file": "action-23.mp3",
+      "textSha256": "97afabdc015c2bb6afda20bb429045e5d287770b7f237bcb85c997ddd2bdcde8",
+      "wordCount": 64,
+      "seconds": 35.88,
+      "revision": "409cc64f3b11"
+    },
+    {
+      "id": "action-24",
+      "topic": "行動と内省",
+      "file": "action-24.mp3",
+      "textSha256": "ac45905a6cbe7caccb92accf7c98cfb719c07e5948a0202e4da4dd637652e35c",
+      "wordCount": 62,
+      "seconds": 28.6,
+      "revision": "bee2b9074df4"
+    },
+    {
+      "id": "action-25",
+      "topic": "行動と内省",
+      "file": "action-25.mp3",
+      "textSha256": "1ddaeebb2e569f60c055959e8e1d2e345695d0c5e9489c51a4804fa77d566043",
+      "wordCount": 66,
+      "seconds": 31.31,
+      "revision": "cf9956abddef"
+    },
+    {
+      "id": "action-26",
+      "topic": "行動と内省",
+      "file": "action-26.mp3",
+      "textSha256": "b59d9db58012aeb140598d992ffc1ea823ae391b9465bd05db11265aa34a9c8c",
+      "wordCount": 64,
+      "seconds": 30.67,
+      "revision": "a60b359eddea"
+    },
+    {
+      "id": "action-27",
+      "topic": "行動と内省",
+      "file": "action-27.mp3",
+      "textSha256": "eea97d5686c40d65852dc7670160e3a29b0de011c87a0de0705258f7b370b54a",
+      "wordCount": 65,
+      "seconds": 27.26,
+      "revision": "a069d8d700b4"
+    },
+    {
+      "id": "action-28",
+      "topic": "行動と内省",
+      "file": "action-28.mp3",
+      "textSha256": "15182fb3b6818e850164205b92ce4620fa9b2f1a3e29e533aeedc1d67c72446c",
+      "wordCount": 65,
+      "seconds": 28.03,
+      "revision": "7bb89da4cb69"
+    },
+    {
+      "id": "action-29",
+      "topic": "行動と内省",
+      "file": "action-29.mp3",
+      "textSha256": "45adb502bf9d73b6e1522118df90225d8f7b3450fe2661a69b7983381fe06e2d",
+      "wordCount": 63,
+      "seconds": 30.71,
+      "revision": "6940cb8b13b6"
+    },
+    {
+      "id": "action-30",
+      "topic": "行動と内省",
+      "file": "action-30.mp3",
+      "textSha256": "1526e0fa8d15ca62e6ed3b1d28c0e8aba83ca319599a5eee1d95d188147336ef",
+      "wordCount": 65,
+      "seconds": 30.94,
+      "revision": "49a8910780fa"
     },
     {
       "id": "voice-01",
       "topic": "発音と身体",
       "file": "voice-01.mp3",
-      "textSha256": "17a841fab7cacb6ddb70c98edce3375a14ed773a3dd9e82538539d91dadc5aa2",
+      "textSha256": "c1dfc693812a2c4f0d38e8f743004f617532c3a6390f33d336f059b38c29f1ed",
       "wordCount": 60,
-      "seconds": 26.32,
-      "revision": "188aeea651ff"
+      "seconds": 25.8,
+      "revision": "dd3ddddb5e8a"
     },
     {
       "id": "voice-02",
       "topic": "発音と身体",
       "file": "voice-02.mp3",
-      "textSha256": "5857277614ef42f5d972fd4e62c457c159d3801c6a193c3d4d243775f1e388b9",
-      "wordCount": 68,
-      "seconds": 32.04,
-      "revision": "ada8884790bd"
+      "textSha256": "38e60822123acf50a84183b9bf9aa871efa9a609eeea02b9e7672a202f634829",
+      "wordCount": 66,
+      "seconds": 30.37,
+      "revision": "0308b0631cd3"
     },
     {
       "id": "voice-03",
       "topic": "発音と身体",
       "file": "voice-03.mp3",
-      "textSha256": "947cd039e660e1debbcdc7462d840e4d216fcc79601d6fbfde421b896b45be1e",
+      "textSha256": "01a6eda77766f3ecf886f3447dd480cb2688705121681b92e22139ecfb43c493",
       "wordCount": 66,
-      "seconds": 34.04,
-      "revision": "59b2ef0cd669"
+      "seconds": 31.69,
+      "revision": "f3700ec0c5e2"
     },
     {
       "id": "voice-04",
       "topic": "発音と身体",
       "file": "voice-04.mp3",
-      "textSha256": "48410f8944a5072d7a212bb60f6db23ca62144843a865769c5983f3182241874",
-      "wordCount": 66,
-      "seconds": 32,
-      "revision": "a83228d8deb9"
+      "textSha256": "675cba441ce083c2e1239a2ee48fc603879deaab3f95a19522c990a56a58acfa",
+      "wordCount": 67,
+      "seconds": 30.78,
+      "revision": "8a76a63c286f"
     },
     {
       "id": "voice-05",
       "topic": "発音と身体",
       "file": "voice-05.mp3",
-      "textSha256": "0f5f629a388ae9e43c8fc8bbfe5f88e2d4c589f69a6cbf24c4780ae49a34db6c",
+      "textSha256": "b07efcfdf108ee1982ebfc5f5669da040d156b7756b12aa01ab235f13813dbf6",
       "wordCount": 68,
-      "seconds": 29.88,
-      "revision": "bc9df1dc9366"
+      "seconds": 31.14,
+      "revision": "e05e6327b455"
     },
     {
       "id": "voice-06",
       "topic": "発音と身体",
       "file": "voice-06.mp3",
-      "textSha256": "5eb65db17d34c3049b71f54c6aa5a4cf2507845574b468c5d5eeef7aa80d5a72",
-      "wordCount": 68,
-      "seconds": 36.44,
-      "revision": "6490f8570ee7"
+      "textSha256": "08cb34daa2fa17d5cfe509dea09fa13237a6fce025f57c88a5df3305a4ba05b8",
+      "wordCount": 67,
+      "seconds": 32.66,
+      "revision": "f7d73e87edfd"
     },
     {
       "id": "voice-07",
       "topic": "発音と身体",
       "file": "voice-07.mp3",
-      "textSha256": "008e7c8b16cf3160045d2237a38bf12855aad1f46afe0b1efe5bbf0d9a1866f7",
-      "wordCount": 67,
-      "seconds": 33.48,
-      "revision": "2487d0ade567"
+      "textSha256": "b4cb1aff4eb1cc9393ce77446be422db8b343dc6372d36ab6df76ec87c61def4",
+      "wordCount": 65,
+      "seconds": 31.43,
+      "revision": "513356d473b0"
     },
     {
       "id": "voice-08",
       "topic": "発音と身体",
       "file": "voice-08.mp3",
-      "textSha256": "4dbd15e0765d673d37d2578a909b3e5c17e8dcb8013983ffd25fa0200f23db68",
-      "wordCount": 67,
-      "seconds": 30.8,
-      "revision": "3943e6e18ea0"
+      "textSha256": "76319e7feb8874ecefe012f29270db8ea104d6447aa2621fb70e22c82ec1b4f8",
+      "wordCount": 65,
+      "seconds": 31.69,
+      "revision": "db9e4ab5e793"
     },
     {
       "id": "voice-09",
       "topic": "発音と身体",
       "file": "voice-09.mp3",
-      "textSha256": "f81d07e0a167f0a79dc6b2aec2b9146cec8bd052f2f31528fd94b4904c53a354",
-      "wordCount": 61,
-      "seconds": 28.84,
-      "revision": "c74990d8cab3"
+      "textSha256": "60d7d4b97615ae6bb09efa1ad93fea3a209fbbc5b453430c1cd6e44fb9b28eab",
+      "wordCount": 60,
+      "seconds": 26.36,
+      "revision": "a02b2be887fe"
     },
     {
       "id": "voice-10",
       "topic": "発音と身体",
       "file": "voice-10.mp3",
-      "textSha256": "f7db73991f6ff68826ecc120944aa6570975f02098ad582e985709790490b3b9",
+      "textSha256": "3edee2eeaacc33897c22f519b0c6c7586de8619c39db931c375f59279bf606dd",
       "wordCount": 68,
-      "seconds": 37.56,
-      "revision": "4d107ea0e222"
+      "seconds": 35.33,
+      "revision": "8733de2cacbf"
     },
     {
       "id": "voice-11",
       "topic": "発音と身体",
       "file": "voice-11.mp3",
-      "textSha256": "b42e08f401fc4d0287f2def3c8a71fd77909a6d3ed3dfb51b56c3c174d370007",
-      "wordCount": 67,
-      "seconds": 31.92,
-      "revision": "801314d9f7a9"
+      "textSha256": "a29991d8f91dd7e90cec810223a6d07c2710171c05cd88111a0b82d40e08278a",
+      "wordCount": 65,
+      "seconds": 31.62,
+      "revision": "895d8708a824"
     },
     {
       "id": "voice-12",
       "topic": "発音と身体",
       "file": "voice-12.mp3",
-      "textSha256": "5e0a5605a74316889cebc22966af57d40bea7e50ee7d82817932988671737fbe",
-      "wordCount": 67,
-      "seconds": 30.2,
-      "revision": "e002d3e2b157"
+      "textSha256": "6616e45262b247863048ad3dfc850f15d20e41f85e5b8f0967db86d7f6f33754",
+      "wordCount": 65,
+      "seconds": 30.53,
+      "revision": "7b8ca803e7cd"
     },
     {
       "id": "voice-13",
       "topic": "発音と身体",
       "file": "voice-13.mp3",
-      "textSha256": "f3f400008640a60bd62a0b6b787ec4abc421e90cf1b295379618223ee203b947",
-      "wordCount": 67,
-      "seconds": 31.2,
-      "revision": "b2225a3ba265"
+      "textSha256": "2dfe350925d858ed7d3934685963b33df683fb8246bb1040ff88e974c4d6513b",
+      "wordCount": 66,
+      "seconds": 27.67,
+      "revision": "5bf2ede3d051"
     },
     {
       "id": "voice-14",
       "topic": "発音と身体",
       "file": "voice-14.mp3",
-      "textSha256": "5ba8ff0c5452553dff35d1f499d4ddce1b099444ea7e9ffde0074c242260ee74",
-      "wordCount": 66,
-      "seconds": 33,
-      "revision": "679544081513"
+      "textSha256": "734fb5df82af1ccfc58f0a7b663619b65a38f84d0c043b47e4994ccf5739603e",
+      "wordCount": 68,
+      "seconds": 31.49,
+      "revision": "661d251185fe"
     },
     {
       "id": "voice-15",
       "topic": "発音と身体",
       "file": "voice-15.mp3",
-      "textSha256": "511791d0f24665eecb834d1d36fdb43cfb58b9f278c884f2497df6c0e60f70e5",
+      "textSha256": "5fb17729c062a5cde1ca0280a7675a4434b38d69fddaff800bed414f103911cc",
+      "wordCount": 66,
+      "seconds": 32.69,
+      "revision": "287d555a3e08"
+    },
+    {
+      "id": "voice-16",
+      "topic": "発音と身体",
+      "file": "voice-16.mp3",
+      "textSha256": "66338f906fb386b934f1c8391a65bafb5410d6080dc64db98ae54632891115dd",
+      "wordCount": 66,
+      "seconds": 29.32,
+      "revision": "eaca46fe0d66"
+    },
+    {
+      "id": "voice-17",
+      "topic": "発音と身体",
+      "file": "voice-17.mp3",
+      "textSha256": "df62a7ee3ae72f28858858261a1a36da90373ec14be501e24c9ffe80029e956e",
       "wordCount": 67,
-      "seconds": 31.84,
-      "revision": "3c4a744a54d7"
+      "seconds": 31.01,
+      "revision": "d6f89e5d626f"
+    },
+    {
+      "id": "voice-18",
+      "topic": "発音と身体",
+      "file": "voice-18.mp3",
+      "textSha256": "aec9a3f008f9bc520bd90929512c7b794a1615c679a063082dee2e47b9a5dccb",
+      "wordCount": 68,
+      "seconds": 31.85,
+      "revision": "53144939350f"
+    },
+    {
+      "id": "voice-19",
+      "topic": "発音と身体",
+      "file": "voice-19.mp3",
+      "textSha256": "56cd6d080f8020c34400e0d7ba7d66badf43be880213582e0f03e9deba95c170",
+      "wordCount": 66,
+      "seconds": 31.28,
+      "revision": "e75299d4ecf6"
+    },
+    {
+      "id": "voice-20",
+      "topic": "発音と身体",
+      "file": "voice-20.mp3",
+      "textSha256": "e6f390dc3e7851ad5d2851f2fac3e27f456da07bc369afe0b6456323a9931a88",
+      "wordCount": 65,
+      "seconds": 33.65,
+      "revision": "eeb0876725a9"
+    },
+    {
+      "id": "voice-21",
+      "topic": "発音と身体",
+      "file": "voice-21.mp3",
+      "textSha256": "9f5421a02eda58f4b8494f98e9694540c2ff7595653772f372e7ee776e93250c",
+      "wordCount": 67,
+      "seconds": 27.93,
+      "revision": "3ae16db35ce7"
+    },
+    {
+      "id": "voice-22",
+      "topic": "発音と身体",
+      "file": "voice-22.mp3",
+      "textSha256": "5a3fa36dc97b8350f4f6ea728779e341da6cf27478f6c250fe0d13b4d802e61f",
+      "wordCount": 66,
+      "seconds": 31.89,
+      "revision": "9790fdd5afa6"
+    },
+    {
+      "id": "voice-23",
+      "topic": "発音と身体",
+      "file": "voice-23.mp3",
+      "textSha256": "4155f3c9ac9b746910b2d6f76456a5f4f2fbcc511f0eb8b73c73d272d97218c5",
+      "wordCount": 64,
+      "seconds": 29.27,
+      "revision": "ff0cbe535c0c"
+    },
+    {
+      "id": "voice-24",
+      "topic": "発音と身体",
+      "file": "voice-24.mp3",
+      "textSha256": "91e65c42754c604412d0bd4f15868f3feb521c2fe2f97d92f0837bec28c6f684",
+      "wordCount": 60,
+      "seconds": 28.42,
+      "revision": "5f986764ef43"
+    },
+    {
+      "id": "voice-25",
+      "topic": "発音と身体",
+      "file": "voice-25.mp3",
+      "textSha256": "c6abaf8b229faa76025622e3dabed96ce988b6027ae29fff874ad26bb5d824ad",
+      "wordCount": 64,
+      "seconds": 29.29,
+      "revision": "8f2eabf1f155"
+    },
+    {
+      "id": "voice-26",
+      "topic": "発音と身体",
+      "file": "voice-26.mp3",
+      "textSha256": "e763647b3164b5836d3d91bbbbc5ac7f0cf7efb1b3016b02c93e1ec6c7b9b328",
+      "wordCount": 68,
+      "seconds": 30.96,
+      "revision": "78619232207a"
+    },
+    {
+      "id": "voice-27",
+      "topic": "発音と身体",
+      "file": "voice-27.mp3",
+      "textSha256": "7123aaacfe8b921d63315d30c25c67240c54d4e15fefc9cfdaeb267b54aade94",
+      "wordCount": 61,
+      "seconds": 29.82,
+      "revision": "17e958d287bf"
+    },
+    {
+      "id": "voice-28",
+      "topic": "発音と身体",
+      "file": "voice-28.mp3",
+      "textSha256": "2a9407600e8493d3e7c8a76bcce2449f71426f2bca7587c2e5233cde86ae3c1c",
+      "wordCount": 61,
+      "seconds": 30.33,
+      "revision": "1ca3e777a6e4"
+    },
+    {
+      "id": "voice-29",
+      "topic": "発音と身体",
+      "file": "voice-29.mp3",
+      "textSha256": "649f9988c83aff39d350cd92dc2456a4c759a21adf4052699f6eb9e4ebc91f6e",
+      "wordCount": 61,
+      "seconds": 29.26,
+      "revision": "939120483518"
+    },
+    {
+      "id": "voice-30",
+      "topic": "発音と身体",
+      "file": "voice-30.mp3",
+      "textSha256": "07f7558ac6f823e5613787ccd7bbe3f059f78e184e0773dc4320a314458abb77",
+      "wordCount": 64,
+      "seconds": 29.47,
+      "revision": "23252170f8cb"
     },
     {
       "id": "expression-01",
       "topic": "表現と学習",
       "file": "expression-01.mp3",
-      "textSha256": "3bc0fb14d93a5543581f83dfd4438ecb3dd685b3d850b187bf209738a485be31",
-      "wordCount": 67,
-      "seconds": 35,
-      "revision": "d2b1ce6eacac"
+      "textSha256": "81623932293ee752c426378a974384f236ce0f63f121bd18e2bfa7acc5a27b4e",
+      "wordCount": 65,
+      "seconds": 29.56,
+      "revision": "c857899a3988"
     },
     {
       "id": "expression-02",
       "topic": "表現と学習",
       "file": "expression-02.mp3",
-      "textSha256": "5e9e23d27ae7118ac79c4a883f08ffc830245456e38f269b087ec6b3a45b2222",
-      "wordCount": 67,
-      "seconds": 34,
-      "revision": "17f7ebd506fc"
+      "textSha256": "079837aaecfbae3f7ed8a518645b1e2362a2df83d77d43776760cd18dc8f4bbf",
+      "wordCount": 65,
+      "seconds": 28.96,
+      "revision": "b5e7cbfc0707"
     },
     {
       "id": "expression-03",
       "topic": "表現と学習",
       "file": "expression-03.mp3",
-      "textSha256": "efd01ed079b0c20e6eaea3bb61b2e714e21d8d4c2fe3cd5ae911573dc0eaed90",
-      "wordCount": 61,
-      "seconds": 32.68,
-      "revision": "1758cdff441f"
+      "textSha256": "10f90525283f4c16128fc32145cd45b12b798783eec27f71d037218bdbd16d54",
+      "wordCount": 60,
+      "seconds": 31.41,
+      "revision": "50d7b92dae26"
     },
     {
       "id": "expression-04",
       "topic": "表現と学習",
       "file": "expression-04.mp3",
-      "textSha256": "cf3f169337b3458a6a5400b9592140c5ec95b960e579c609e2d51657af2741da",
-      "wordCount": 66,
-      "seconds": 37.76,
-      "revision": "8853e9a5c240"
+      "textSha256": "87471fbaa43444e1841f807783d94a4f265607cd37f696904a258bfb3a2157b7",
+      "wordCount": 65,
+      "seconds": 35.84,
+      "revision": "1e74bd5e2a9c"
     },
     {
       "id": "expression-05",
       "topic": "表現と学習",
       "file": "expression-05.mp3",
-      "textSha256": "d5a2dc50810adc7d974b75f41db0342e7da100701e6bbafcb02323b53d163db8",
-      "wordCount": 67,
-      "seconds": 30.8,
-      "revision": "549d07ddf4f9"
+      "textSha256": "a1d73fae422d07a6cdc4dedfb90e83c0f708e7070cf1b05b4afe685c4a8a9324",
+      "wordCount": 66,
+      "seconds": 31.58,
+      "revision": "b78e946991d2"
     },
     {
       "id": "expression-06",
       "topic": "表現と学習",
       "file": "expression-06.mp3",
-      "textSha256": "2cf1ae5c4e27dfa5c1aef9a0aba91596dae4544d36015a1b25a951f39350a231",
-      "wordCount": 61,
-      "seconds": 27.32,
-      "revision": "e29528e3cd19"
+      "textSha256": "7921621fb72c781705e2ab862034ce11c638a47fddb4401c76c9dbb42faf80c0",
+      "wordCount": 60,
+      "seconds": 25.82,
+      "revision": "3bb885222e77"
     },
     {
       "id": "expression-07",
       "topic": "表現と学習",
       "file": "expression-07.mp3",
-      "textSha256": "35a3c39fc02c06b5500e1ec5b01d4c9b867bbcb07670e34d1e181905311cbb80",
-      "wordCount": 66,
-      "seconds": 33.52,
-      "revision": "6fc5aa5df222"
+      "textSha256": "0af99e80dbc7bcfe4c3291086dded51f2b7a37563f5b30a7c2de800caacbb076",
+      "wordCount": 64,
+      "seconds": 29.36,
+      "revision": "3f064557b09c"
     },
     {
       "id": "expression-08",
       "topic": "表現と学習",
       "file": "expression-08.mp3",
-      "textSha256": "b4f7e9f22b9b25466c351e6c438a7277f60bf3ef6548cc097d8fbd21c2607a97",
-      "wordCount": 68,
-      "seconds": 35.08,
-      "revision": "834d4e66abe4"
+      "textSha256": "2ee11c0506a606f42b3ef14dab5a5af98085485bd9988391e7426baa7a1b445e",
+      "wordCount": 66,
+      "seconds": 33.12,
+      "revision": "bf21e9508147"
     },
     {
       "id": "expression-09",
       "topic": "表現と学習",
       "file": "expression-09.mp3",
-      "textSha256": "25a0f1c5071d9f4b7d67c8ae5df1bf62fa2001016e8cf323f76d180a4a191af2",
-      "wordCount": 67,
-      "seconds": 31.88,
-      "revision": "ae115b59afdb"
+      "textSha256": "9148dd3f59e6d52503dd02c01587bce77041d6c4268cd83794fb820fc3073e8c",
+      "wordCount": 66,
+      "seconds": 32.07,
+      "revision": "4afb072a44fd"
     },
     {
       "id": "expression-10",
       "topic": "表現と学習",
       "file": "expression-10.mp3",
-      "textSha256": "286ee19eb54450ef56628bdfb7837d03fb53008ad4b4a9e8ce4477b389f87b56",
+      "textSha256": "fad486bdd768b8b5d56bb48309f2678d09e46c7727685fdb9ce28319fd989303",
       "wordCount": 60,
-      "seconds": 30.32,
-      "revision": "b39962146496"
+      "seconds": 29.32,
+      "revision": "a4a2950c2fb6"
     },
     {
       "id": "expression-11",
       "topic": "表現と学習",
       "file": "expression-11.mp3",
-      "textSha256": "7fbe1fa4fccc29c0e7b4cfe230bbe3a4ab8b1b162d3ba4c8f778a3e75bb640d7",
-      "wordCount": 69,
-      "seconds": 34,
-      "revision": "3e0953384aca"
+      "textSha256": "bc9ef96d9dc5458f3819f141974d11e06fabd30c4e4a2aa565b3756eb2f7553a",
+      "wordCount": 68,
+      "seconds": 31.61,
+      "revision": "73847bbd10ef"
     },
     {
       "id": "expression-12",
       "topic": "表現と学習",
       "file": "expression-12.mp3",
-      "textSha256": "b407dd328adcb2006cff033fa06551a6f96dc16f525f9ebd3372eba38b63f5f3",
+      "textSha256": "2dd6df7fcaf9587a28e482295dceff64666aad0ae80499ce529f3d8f670c5aca",
       "wordCount": 65,
-      "seconds": 32.6,
-      "revision": "41c529abfe64"
+      "seconds": 30.21,
+      "revision": "7b318af36029"
     },
     {
       "id": "expression-13",
       "topic": "表現と学習",
       "file": "expression-13.mp3",
-      "textSha256": "cbd257a2ea7724e207aba43d512fa51750c2af37f8d74bf7c5e63402eb162357",
-      "wordCount": 69,
-      "seconds": 30.56,
-      "revision": "e4370962aa90"
+      "textSha256": "9a5e30a74d73f71fa50eae53e0d90f1bcfbf8d84e4e85762db9d50cdae26a22e",
+      "wordCount": 68,
+      "seconds": 30.8,
+      "revision": "a2d0645d9aaf"
     },
     {
       "id": "expression-14",
       "topic": "表現と学習",
       "file": "expression-14.mp3",
-      "textSha256": "d69dc181ee3c6a2e924919e71fb0a85fc9256d572ca46c81f193c3d492099580",
-      "wordCount": 69,
-      "seconds": 36.32,
-      "revision": "cc3440df2586"
+      "textSha256": "9dda17b0df77692b29826743278d5aaa538cac2d611ab656b4bb97bb9b536ece",
+      "wordCount": 68,
+      "seconds": 35.04,
+      "revision": "65b66c579f8c"
     },
     {
       "id": "expression-15",
       "topic": "表現と学習",
       "file": "expression-15.mp3",
-      "textSha256": "c3d3da25388ec0861d9f91e6f73664aead57ec1949fa8316b6fe6c4ff5a7a768",
+      "textSha256": "f70ad10d13c4d2bf5c1a2474fc22230c46eb5c34f14e0894a88441c233facb67",
+      "wordCount": 65,
+      "seconds": 33.69,
+      "revision": "ce164c04b361"
+    },
+    {
+      "id": "expression-16",
+      "topic": "表現と学習",
+      "file": "expression-16.mp3",
+      "textSha256": "ac5f9639d030f241c0b68c127188a5a036e72aedc3aac0171da9ca748ca13b45",
+      "wordCount": 66,
+      "seconds": 26.5,
+      "revision": "e0626014c4fa"
+    },
+    {
+      "id": "expression-17",
+      "topic": "表現と学習",
+      "file": "expression-17.mp3",
+      "textSha256": "f8d445eae9b7a6d425910e08f89d454e54173484a8fce09082580222bb052336",
       "wordCount": 64,
-      "seconds": 31.92,
-      "revision": "0db8a2b7f397"
+      "seconds": 25.58,
+      "revision": "95de5847a2ab"
+    },
+    {
+      "id": "expression-18",
+      "topic": "表現と学習",
+      "file": "expression-18.mp3",
+      "textSha256": "6cd0ea998fbd6ec3746c04802c87e999bafeda2cc67d85f739e26e78918dd252",
+      "wordCount": 63,
+      "seconds": 27.68,
+      "revision": "8f80672762ce"
+    },
+    {
+      "id": "expression-19",
+      "topic": "表現と学習",
+      "file": "expression-19.mp3",
+      "textSha256": "504b708c5673e51dafed114b7f64b8d6b73fa2fd33af6ba96ddf189c9a6bd0e5",
+      "wordCount": 65,
+      "seconds": 33.14,
+      "revision": "6f936e99a1cb"
+    },
+    {
+      "id": "expression-20",
+      "topic": "表現と学習",
+      "file": "expression-20.mp3",
+      "textSha256": "9d3ec1b6d3691dd41c758115a09a5d68bd351d18470e9010a19ce32a2c1547dd",
+      "wordCount": 64,
+      "seconds": 28.27,
+      "revision": "efca03c80e19"
+    },
+    {
+      "id": "expression-21",
+      "topic": "表現と学習",
+      "file": "expression-21.mp3",
+      "textSha256": "880e3c6272ee828d759895c91d04b057f1f0152784fe7f90c708c97db076b325",
+      "wordCount": 65,
+      "seconds": 28.28,
+      "revision": "297c46f2d153"
+    },
+    {
+      "id": "expression-22",
+      "topic": "表現と学習",
+      "file": "expression-22.mp3",
+      "textSha256": "7f33e511dec13c24235eabf739a5f76ea63d6ec3ea906d1d0dd8a5b290be09e4",
+      "wordCount": 65,
+      "seconds": 28.22,
+      "revision": "62973fada2da"
+    },
+    {
+      "id": "expression-23",
+      "topic": "表現と学習",
+      "file": "expression-23.mp3",
+      "textSha256": "eb24eb85e87414669f12c4a7d31089daa83054e88dfac587849c85f7bfaa3d0f",
+      "wordCount": 65,
+      "seconds": 30.35,
+      "revision": "91676749f763"
+    },
+    {
+      "id": "expression-24",
+      "topic": "表現と学習",
+      "file": "expression-24.mp3",
+      "textSha256": "7510144403f1bd2dd68ad2df3c23f09931adac59c68646780e25a61a1a8c900d",
+      "wordCount": 63,
+      "seconds": 31.91,
+      "revision": "05433fa53c56"
+    },
+    {
+      "id": "expression-25",
+      "topic": "表現と学習",
+      "file": "expression-25.mp3",
+      "textSha256": "1705ce4b7b204277b55efa2246701f73b93ba0c2f36992160a456d8e58c335b0",
+      "wordCount": 64,
+      "seconds": 28.21,
+      "revision": "ebcf95d78ecf"
+    },
+    {
+      "id": "expression-26",
+      "topic": "表現と学習",
+      "file": "expression-26.mp3",
+      "textSha256": "e363f6a490f65ed7f3b99ea968ee8c729a06f62aec5a12985e5efcc97d53944a",
+      "wordCount": 66,
+      "seconds": 29.73,
+      "revision": "acf5b51f8a42"
+    },
+    {
+      "id": "expression-27",
+      "topic": "表現と学習",
+      "file": "expression-27.mp3",
+      "textSha256": "ae2351ed246a4660371253a39732db3d2f06ecd7e376d0668f587bd294275ed0",
+      "wordCount": 65,
+      "seconds": 30.75,
+      "revision": "5ac549423e66"
+    },
+    {
+      "id": "expression-28",
+      "topic": "表現と学習",
+      "file": "expression-28.mp3",
+      "textSha256": "c5e165b5022af880ab23ca70b190de3f1f8a3482cb3b9f5ca4e0515201d661c8",
+      "wordCount": 67,
+      "seconds": 29.18,
+      "revision": "3671fcf70144"
+    },
+    {
+      "id": "expression-29",
+      "topic": "表現と学習",
+      "file": "expression-29.mp3",
+      "textSha256": "36776fc1a6bbc86c3334dbe38b0a7257e7b79863e422288ed8024258a726f4c3",
+      "wordCount": 66,
+      "seconds": 32.83,
+      "revision": "d3a4276ba92a"
+    },
+    {
+      "id": "expression-30",
+      "topic": "表現と学習",
+      "file": "expression-30.mp3",
+      "textSha256": "f130a734c9d9845171308da416c5d6150f79a5ff60d7e6631ea6609872a125f2",
+      "wordCount": 64,
+      "seconds": 30.59,
+      "revision": "63737e9335ce"
     },
     {
       "id": "society-01",
       "topic": "社会と人との関係",
       "file": "society-01.mp3",
-      "textSha256": "28300cbbb64518b847a160689491a9438e50c145af38c13ee97667988916b22a",
-      "wordCount": 68,
-      "seconds": 36.12,
-      "revision": "c58063f9ce2c"
+      "textSha256": "c420eccad230ba04751cf71f49ed6b90ea90d3ca4cf4685e0e3f640f0cce12b2",
+      "wordCount": 64,
+      "seconds": 37.76,
+      "revision": "6badb8edbf72"
     },
     {
       "id": "society-02",
       "topic": "社会と人との関係",
       "file": "society-02.mp3",
-      "textSha256": "510f18811cce4f0c4570515ad012d6ce96f2c494aadb69ec525471f3a07c6702",
+      "textSha256": "acaac0ac0986c78d79bd2546a733483611849fbfb798ddc8d35ce3b107a2a8b6",
       "wordCount": 64,
-      "seconds": 33.68,
-      "revision": "af1a4651f507"
+      "seconds": 32.86,
+      "revision": "7ebbbd24fee3"
     },
     {
       "id": "society-03",
       "topic": "社会と人との関係",
       "file": "society-03.mp3",
-      "textSha256": "74726cf5aecb8ab1fdcd82f2cd36e255881129914e803cc27f42d7a6f06ed9f6",
-      "wordCount": 61,
-      "seconds": 29.48,
-      "revision": "0090ddf8132d"
+      "textSha256": "5865bbee3aa4b637a451446d874e400cc4664d68717ff86bfd81654925e220d3",
+      "wordCount": 60,
+      "seconds": 29.26,
+      "revision": "ef0f76063bea"
     },
     {
       "id": "society-04",
       "topic": "社会と人との関係",
       "file": "society-04.mp3",
-      "textSha256": "816f7fa1530967dbf3c160d1919466648c9fe6f35c8b3c70ac41b9fe2f1933cc",
+      "textSha256": "0046909204e6715ba1e824719193372659a3280e5b48cf67edf7c4fe45bf0dc3",
       "wordCount": 68,
-      "seconds": 35.44,
-      "revision": "79facec33469"
+      "seconds": 37.3,
+      "revision": "91f3f28ecf00"
     },
     {
       "id": "society-05",
       "topic": "社会と人との関係",
       "file": "society-05.mp3",
-      "textSha256": "716ff3b2a6312b26a440d0daa67b207b95fba5a4ad8522b8cfa9b716276dc8e3",
-      "wordCount": 68,
-      "seconds": 36.28,
-      "revision": "c39e0414c30e"
+      "textSha256": "7e5ddc36c84d94689afbe59b4bd90997d13ae4ac692f80a27aa7cf5b0871c6c5",
+      "wordCount": 67,
+      "seconds": 36.37,
+      "revision": "3f2e8bb85829"
     },
     {
       "id": "society-06",
       "topic": "社会と人との関係",
       "file": "society-06.mp3",
-      "textSha256": "20e86ffcbc7057902a75f913e86782483517a48b07307559bb2a41b4c1b59fa0",
-      "wordCount": 62,
-      "seconds": 28.12,
-      "revision": "0d5b2c6becd1"
+      "textSha256": "1bde066aa66c38ad528eba13000bf1bd256ab78a36585271e81f82f809c51b05",
+      "wordCount": 61,
+      "seconds": 27.58,
+      "revision": "917d702a02a7"
     },
     {
       "id": "society-07",
       "topic": "社会と人との関係",
       "file": "society-07.mp3",
-      "textSha256": "e7a18ef8558d2a23cc4b1c42a91b25014027955c7f7267b8f6949f9582833f21",
-      "wordCount": 66,
-      "seconds": 30.24,
-      "revision": "fe7ea58fadb3"
+      "textSha256": "1cad1108df5180d5eb1231d1cc04f7dd89fb30d8ab777fe08f8240b5adb8266c",
+      "wordCount": 64,
+      "seconds": 32.06,
+      "revision": "bbe84794c035"
     },
     {
       "id": "society-08",
       "topic": "社会と人との関係",
       "file": "society-08.mp3",
-      "textSha256": "fc4ff3daa7520094df2213a3375d05f7478fdd791b79a555850741c6b18cbebe",
-      "wordCount": 69,
-      "seconds": 32.32,
-      "revision": "1337d52431d0"
+      "textSha256": "e5e84ecbf0571b5fd4c45530cfdebe8c28e69f63a22e1d97f942a0daf60ca0fc",
+      "wordCount": 66,
+      "seconds": 33.12,
+      "revision": "d6598f9c5d85"
     },
     {
       "id": "society-09",
       "topic": "社会と人との関係",
       "file": "society-09.mp3",
-      "textSha256": "86586a073f3bc37732e7b5d28e85d6743ef39aab946b5365b3a502f62212ca00",
-      "wordCount": 68,
-      "seconds": 39.2,
-      "revision": "4b8f3f588358"
+      "textSha256": "c2d1e3ef41b9f9b1d29f664fb9d807896c23b2860003c02aafc013d6cbcc607c",
+      "wordCount": 67,
+      "seconds": 33.6,
+      "revision": "5d2f8ce6e911"
     },
     {
       "id": "society-10",
       "topic": "社会と人との関係",
       "file": "society-10.mp3",
-      "textSha256": "7972a7b373b262165452e3384d5b3fbb5af7cec67566774a8cbb1344f0c39f36",
-      "wordCount": 65,
-      "seconds": 33.36,
-      "revision": "52b9f6529409"
+      "textSha256": "503520c52bab22b0ad5a0859c69b76fb92f68acd6538bd3f608d5a98bf715838",
+      "wordCount": 64,
+      "seconds": 34.72,
+      "revision": "e1f4cbe8ed19"
     },
     {
       "id": "society-11",
       "topic": "社会と人との関係",
       "file": "society-11.mp3",
-      "textSha256": "d60551ee9543641615a229e8f0185d3e7c9b05f48920b7af88a750f6b4687c11",
+      "textSha256": "eca3d02aac1c5b8862a01e96450b214f89a53dc2b6466ab006a808b87804ab2a",
       "wordCount": 61,
-      "seconds": 30.24,
-      "revision": "2a5aad7ea322"
+      "seconds": 30.1,
+      "revision": "91fef43eb5bf"
     },
     {
       "id": "society-12",
       "topic": "社会と人との関係",
       "file": "society-12.mp3",
-      "textSha256": "2b6288fa66cde0c58111a845acb1f4eafc2c2907ddb593928f013ee5b4929142",
-      "wordCount": 68,
-      "seconds": 34.76,
-      "revision": "49f50ef0d5b1"
+      "textSha256": "6f80cf50070fba05bc45bdf0e6ced8e032bd868ade81bc1efb06d9794da523fd",
+      "wordCount": 67,
+      "seconds": 33.21,
+      "revision": "17cb5b1ec22b"
     },
     {
       "id": "society-13",
       "topic": "社会と人との関係",
       "file": "society-13.mp3",
-      "textSha256": "675ec58a733af7207c31638eecc10f5f20a3840c40ce2d6f7ad40316ce6016a7",
-      "wordCount": 67,
-      "seconds": 36.28,
-      "revision": "467383931261"
+      "textSha256": "cb74b5512e75cc87feec5685aa19fa9034b5e2f7f184b1204d48066463f9ab2f",
+      "wordCount": 66,
+      "seconds": 34.7,
+      "revision": "e55957c71a93"
     },
     {
       "id": "society-14",
       "topic": "社会と人との関係",
       "file": "society-14.mp3",
-      "textSha256": "1719cc1a2d2ac77aeab52af0bec3104496fc8041712dc4e4a5fc4620968a3aaf",
+      "textSha256": "8dcad7bdf2332e53c9b0777eeada014e388ad0f722f2ac563551292ffda13df5",
       "wordCount": 69,
-      "seconds": 34.36,
-      "revision": "7a162e72f9d7"
+      "seconds": 31.92,
+      "revision": "a66fc47ee906"
     },
     {
       "id": "society-15",
       "topic": "社会と人との関係",
       "file": "society-15.mp3",
-      "textSha256": "f74d5ac00d663c07380623f0c073b8f29a045f358d66dcbf83613d16175b65cc",
+      "textSha256": "cb388fcf38ddb03f442c1158c7ada8e83688c83e09f683ede0e9403663e878c5",
+      "wordCount": 67,
+      "seconds": 32.55,
+      "revision": "4e7083d4ad71"
+    },
+    {
+      "id": "society-16",
+      "topic": "社会と人との関係",
+      "file": "society-16.mp3",
+      "textSha256": "9dbef4447924d8f4fea5330d7f0b455b123a80ee37e7275bcb848535c0b35793",
+      "wordCount": 66,
+      "seconds": 33.63,
+      "revision": "372cb734894a"
+    },
+    {
+      "id": "society-17",
+      "topic": "社会と人との関係",
+      "file": "society-17.mp3",
+      "textSha256": "a6ad0e4035ce7a73d4dead39af7aff7ffae3017d30cb1131a4cc626cc76eafbf",
+      "wordCount": 65,
+      "seconds": 34.41,
+      "revision": "7a8343fcb503"
+    },
+    {
+      "id": "society-18",
+      "topic": "社会と人との関係",
+      "file": "society-18.mp3",
+      "textSha256": "7081d7ccfb97b49453c75d1c7f63b53c9c9503444d8b56e051a43c5e3c64236a",
       "wordCount": 68,
-      "seconds": 36.08,
-      "revision": "26c56263cd53"
+      "seconds": 35.65,
+      "revision": "1c8b76565f63"
+    },
+    {
+      "id": "society-19",
+      "topic": "社会と人との関係",
+      "file": "society-19.mp3",
+      "textSha256": "b1c671155c2cf7cf3fdb06c5d69a2dd868e14182284ba80ec5840ff5913cb580",
+      "wordCount": 65,
+      "seconds": 29.99,
+      "revision": "071949e8a45b"
+    },
+    {
+      "id": "society-20",
+      "topic": "社会と人との関係",
+      "file": "society-20.mp3",
+      "textSha256": "5c3b51d74618cff0d722be1402088365c2415f3de7e97ccc28b16afdb00f7b86",
+      "wordCount": 68,
+      "seconds": 29.69,
+      "revision": "0c2c57e33d97"
+    },
+    {
+      "id": "society-21",
+      "topic": "社会と人との関係",
+      "file": "society-21.mp3",
+      "textSha256": "2ba599125387b154724e4c38cb293d24d872254bf2c416701a35f078d2da3117",
+      "wordCount": 64,
+      "seconds": 27.96,
+      "revision": "81a20161ca3e"
+    },
+    {
+      "id": "society-22",
+      "topic": "社会と人との関係",
+      "file": "society-22.mp3",
+      "textSha256": "d3027e95a786c0ed7272b649291d7ca110d7b14fdfcb0cf19f015eff3b7b2de3",
+      "wordCount": 62,
+      "seconds": 28.4,
+      "revision": "c1465b56d643"
+    },
+    {
+      "id": "society-23",
+      "topic": "社会と人との関係",
+      "file": "society-23.mp3",
+      "textSha256": "8ad4cd3bc81f7b8e6c34f476a9b6b718f66c107ac2b32956a7783521da474217",
+      "wordCount": 62,
+      "seconds": 29.96,
+      "revision": "a79a03226d2c"
+    },
+    {
+      "id": "society-24",
+      "topic": "社会と人との関係",
+      "file": "society-24.mp3",
+      "textSha256": "76162c5be33e481a74e7c042e109a2c3bb2e485141f4d41fd73487eadcf1b1a7",
+      "wordCount": 64,
+      "seconds": 31.49,
+      "revision": "3daa39e1a03d"
+    },
+    {
+      "id": "society-25",
+      "topic": "社会と人との関係",
+      "file": "society-25.mp3",
+      "textSha256": "539a5099ec01a28a2c1bdf363351df129e0a2a18e5e8b5c97edd409026df537a",
+      "wordCount": 66,
+      "seconds": 29.84,
+      "revision": "dae6595308b7"
+    },
+    {
+      "id": "society-26",
+      "topic": "社会と人との関係",
+      "file": "society-26.mp3",
+      "textSha256": "c912da22dcb897314affef496c8c9a4beb50a732ecde5eda035115a32be02e34",
+      "wordCount": 61,
+      "seconds": 30.62,
+      "revision": "a0233aa0967e"
+    },
+    {
+      "id": "society-27",
+      "topic": "社会と人との関係",
+      "file": "society-27.mp3",
+      "textSha256": "7086721284611f4ebbe5f5d2135bdb2b4214dcc96262f822a88705dd0b8d5846",
+      "wordCount": 64,
+      "seconds": 30.9,
+      "revision": "c569c25e9455"
+    },
+    {
+      "id": "society-28",
+      "topic": "社会と人との関係",
+      "file": "society-28.mp3",
+      "textSha256": "2e01d3eafdc3c042062df520ff1d9d2c46470b683923935d41dd690c93145ad8",
+      "wordCount": 63,
+      "seconds": 29.35,
+      "revision": "b3837999f18e"
+    },
+    {
+      "id": "society-29",
+      "topic": "社会と人との関係",
+      "file": "society-29.mp3",
+      "textSha256": "5a2a329844c27338020d76d4f995f35494f6c2f1b7a84f4a0ea2946b4ced789c",
+      "wordCount": 63,
+      "seconds": 32.16,
+      "revision": "d983847a54ca"
+    },
+    {
+      "id": "society-30",
+      "topic": "社会と人との関係",
+      "file": "society-30.mp3",
+      "textSha256": "2ef83681bd9c2ddde9f6b52b238dfdc9920040e2e0e5c5cc2f0b33df7f716b46",
+      "wordCount": 65,
+      "seconds": 30.17,
+      "revision": "184a35f04f17"
     }
   ]
 }

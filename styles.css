@@ -24,3 +24,5 @@ main{max-width:860px;margin:0 auto;padding:43px 24px 30px}.section-heading{displ
 @media(max-width:620px){.topic-speech{padding:18px 13px}.topic-speech h2{font-size:18px}.topic-speech-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.topic-speech-topic{min-width:0;padding:9px 8px}.topic-speech-actions .button{flex:1 1 100%}.topic-speech-card{padding:14px}.topic-speech-text{font-size:15px;line-height:1.75}}
 
 .topic-speech-meta{display:flex;align-items:center;gap:9px;flex:none}.topic-speech-index{color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.04em}
+.topic-speech-batch{margin:12px 0 14px}.topic-speech-batch .button{max-width:100%}.topic-speech-batch-status{min-height:1em;margin:7px 0 0;color:#6c7884;font-size:11px}
+@media(max-width:620px){.topic-speech-batch .button{width:100%}}

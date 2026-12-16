@@ -8,7 +8,7 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-192.png" />
-    <link rel="stylesheet" href="styles.css?v=25" />
+    <link rel="stylesheet" href="styles.css?v=26" />
     <title>備忘録</title>
   </head>
   <body>
@@ -56,7 +56,11 @@
           <p class="hint" id="topic-count"></p>
           <section class="topic-speech" aria-labelledby="topic-speech-heading">
             <h2 id="topic-speech-heading">テーマから広げるスピーチ練習</h2>
-            <p class="hint">テーマを選ぶか「別の英文を再生」を押すたびに、格言に着想を得たCEFR B2相当・60〜70語の英文がすぐに表示されます。</p>
+            <p class="hint">全6テーマ・各30英文。格言に着想を得たCEFR B2相当・60〜70語の英文を練習できます。</p>
+            <div class="topic-speech-batch">
+              <button id="topic-speech-batch-play" class="button button-dark" type="button">全テーマをランダムに3回ずつ再生</button>
+              <p class="topic-speech-batch-status" id="topic-speech-batch-status" aria-live="polite"></p>
+            </div>
             <div class="topic-speech-buttons" id="topic-speech-buttons" role="group" aria-label="スピーチのテーマ"></div>
             <article class="topic-speech-card" id="topic-speech-card" aria-live="polite" hidden>
               <div class="topic-speech-heading-row"><h3 id="topic-speech-title"></h3><div class="topic-speech-meta"><span class="topic-speech-index" id="topic-speech-index"></span><span class="topic-speech-count" id="topic-speech-word-count"></span></div></div>
@@ -122,6 +126,6 @@
 
     </main>
     <script src="data.js?v=137"></script>
-    <script src="app.js?v=92"></script>
+    <script src="app.js?v=93"></script>
   </body>
 </html>
