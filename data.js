@@ -791,5 +791,6 @@ window.MAXIMS = [
   {"id":790,"audioId":811,"topic":"発音と身体","topicLabel":"発音と身体","ja":"発音とは腔内におけるダンスだ。","en":"Pronunciation is a dance inside the mouth."},
   {"id":791,"audioId":812,"topic":"学びと思考","topicLabel":"学びと思考","ja":"さっきまで意識に浮かんでいなかったアイディアが、今ふと浮かぶのは何故か。現在のドーパミン濃度とどの程度関係があるか？","en":"Why does an idea that was not in my awareness a moment ago suddenly come to mind now? To what extent is this related to my current dopamine level?"},
   {"id":792,"audioId":813,"topic":"表現と学習","topicLabel":"表現と学習","ja":"落語もまた、合気道で言われるところの「気の流れ」の表現形式の一つである。","en":"Rakugo is also one way of expressing what aikido calls the “flow of ki.”"},
-  {"id":793,"audioId":814,"topic":"意味と思索","topicLabel":"意味と思索","ja":"見た瞬間に分かった気になってしまうのが嫌なら、はじめから見なければいいというだけの話だ。","en":"If you dislike feeling as though you understand something the moment you see it, you can simply choose not to look at it in the first place."}
+  {"id":793,"audioId":814,"topic":"意味と思索","topicLabel":"意味と思索","ja":"見た瞬間に分かった気になってしまうのが嫌なら、はじめから見なければいいというだけの話だ。","en":"If you dislike feeling as though you understand something the moment you see it, you can simply choose not to look at it in the first place."},
+  {"id":794,"audioId":815,"topic":"行動と内省","topicLabel":"行動と内省","ja":"大切なのは、おのれが何に価値を置いているかを見極め、自分自身の価値観と一致する行動が生じる環境を自ら整えることだ。","en":"What matters is discerning what you value and creating the conditions in your own life that enable you to act in ways aligned with those values."}
 ];
